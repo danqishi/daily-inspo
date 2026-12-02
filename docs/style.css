@@ -1,11 +1,11 @@
 :root {
   --bg: #f6f5f2; --card: #fff; --text: #22212b; --muted: #77748a; --line: #e7e4ee;
-  --accent: #5b4bdb; --accent-soft: #eeebff; --warn-bg: #fff4e0; --warn: #9a5b00;
+  --accent: #5b4bdb; --accent-soft: #eeebff; --accent-fg: #fff; --warn-bg: #fff4e0; --warn: #9a5b00; --err: #d33;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #15141c; --card: #201f2a; --text: #ecebf3; --muted: #9a97ad; --line: #302e3d;
-    --accent: #a497ff; --accent-soft: #2c2847; --warn-bg: #3a2d14; --warn: #ffc56b;
+    --accent: #a497ff; --accent-soft: #2c2847; --accent-fg: #15141c; --warn-bg: #3a2d14; --warn: #ffc56b; --err: #ff7b7b;
   }
 }
 * { box-sizing: border-box; }
@@ -109,3 +109,65 @@ details.syncbox { display: block; }
 #lightbox img { max-width: 96vw; max-height: 92vh; }
 /* 每日一句：文案用衬线字体，更像摘抄 */
 [id^="quote-"] h3 { font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", serif; font-weight: 500; font-size: 20px; line-height: 1.7; }
+
+/* 入口极简全屏密码验证遮罩 */
+html:not(.unlocked) .top,
+html:not(.unlocked) main { display: none; }
+html:not(.unlocked) body { overflow: hidden; }
+html.unlocked #auth-gate:not(.leaving) { display: none; }
+
+#auth-gate {
+  position: fixed; inset: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: center;
+  padding: calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+  background: var(--bg); color: var(--text);
+  overflow-y: auto;
+  opacity: 1; transition: opacity .28s ease;
+}
+#auth-gate.leaving { opacity: 0; pointer-events: none; }
+.gate-box { width: 100%; max-width: 320px; text-align: center; }
+.gate-mark {
+  width: 46px; height: 46px; margin: 0 auto 14px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 14px; background: var(--accent-soft); color: var(--accent);
+  font-size: 20px; line-height: 1;
+}
+.gate-title { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: .04em; color: var(--text); }
+.gate-sub { margin: 4px 0 24px; font-size: 13px; color: var(--muted); }
+.gate-field { position: relative; display: flex; align-items: center; }
+.gate-field input {
+  width: 100%; padding: 12px 42px;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--card); color: var(--text);
+  font-size: 16px; text-align: center; letter-spacing: .24em;
+  outline: none; transition: border-color .18s, box-shadow .18s;
+}
+.gate-field input::placeholder { font-size: 14px; letter-spacing: .06em; color: var(--muted); }
+.gate-field input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.gate-field.err input { border-color: var(--err); box-shadow: none; }
+.gate-eye {
+  position: absolute; right: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; padding: 0; border: 0; background: none;
+  color: var(--muted); cursor: pointer; border-radius: 8px; transition: color .15s;
+}
+.gate-eye:hover { color: var(--text); }
+.gate-btn {
+  width: 100%; margin-top: 12px; padding: 11px 16px;
+  border: 0; border-radius: 12px;
+  background: var(--accent); color: var(--accent-fg);
+  font-size: 15px; font-weight: 600; letter-spacing: .08em;
+  cursor: pointer; transition: opacity .18s;
+}
+.gate-btn:hover { opacity: .9; }
+.gate-btn:disabled { opacity: .6; cursor: default; }
+.gate-msg { min-height: 22px; margin: 14px 0 0; font-size: 12px; color: var(--muted); }
+.gate-msg.err { color: var(--err); }
+@keyframes gateShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+.gate-field.shake { animation: gateShake 360ms cubic-bezier(.36, .07, .19, .97) both; }

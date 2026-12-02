@@ -447,11 +447,112 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("#lightbox")) $lightbox.hidden = true;
 });
 
-window.addEventListener("hashchange", route);
-route();
-syncNow();
-// 切回这个页面时（比如手机上从别的 App 回来）拉一次，看看别的设备有没有新收藏
-document.addEventListener("visibilitychange", () => {
-  const last = +localStorage.getItem("sync:last") || 0;
-  if (document.visibilityState === "visible" && Date.now() - last > 60e3) syncNow();
-});
+const AUTH_KEY = "daily-inspo:unlocked";
+const AUTH_CODE = "142228";
+let appInitialized = false;
+
+function isAuthUnlocked() {
+  try {
+    return localStorage.getItem(AUTH_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function saveAuthUnlocked() {
+  try {
+    localStorage.setItem(AUTH_KEY, "1");
+  } catch {}
+}
+
+function initApp() {
+  if (appInitialized) return;
+  appInitialized = true;
+  window.addEventListener("hashchange", route);
+  route();
+  syncNow();
+  // 切回这个页面时（比如手机上从别的 App 回来）拉一次，看看别的设备有没有新收藏
+  document.addEventListener("visibilitychange", () => {
+    const last = +localStorage.getItem("sync:last") || 0;
+    if (document.visibilityState === "visible" && Date.now() - last > 60e3) syncNow();
+  });
+}
+
+function setupAuthGate() {
+  const $gate = document.getElementById("auth-gate");
+  if (!$gate || isAuthUnlocked()) {
+    document.documentElement.classList.add("unlocked");
+    $gate?.remove();
+    initApp();
+    return;
+  }
+
+  const $form = document.getElementById("gateForm");
+  const $field = document.getElementById("gateField");
+  const $input = document.getElementById("gateInput");
+  const $toggle = document.getElementById("gateToggle");
+  const $submit = document.getElementById("gateSubmit");
+  const $msg = document.getElementById("gateMsg");
+  const defaultMsg = $msg.textContent;
+  const eyeOpenSVG = $toggle.innerHTML;
+  const eyeOffSVG = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.4 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3.6 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg>`;
+
+  const showError = (text) => {
+    $msg.textContent = text;
+    $msg.classList.add("err");
+    $msg.setAttribute("role", "alert");
+    $field.classList.add("err");
+    $field.classList.remove("shake");
+    requestAnimationFrame(() => $field.classList.add("shake"));
+    $input.setAttribute("aria-invalid", "true");
+    $input.focus();
+  };
+
+  const clearError = () => {
+    if (!$field.classList.contains("err")) return;
+    $msg.textContent = defaultMsg;
+    $msg.classList.remove("err");
+    $msg.removeAttribute("role");
+    $field.classList.remove("err");
+    $input.removeAttribute("aria-invalid");
+  };
+
+  $field.addEventListener("animationend", () => $field.classList.remove("shake"));
+  $input.addEventListener("input", clearError);
+
+  $toggle.addEventListener("click", () => {
+    const show = $input.type === "password";
+    $input.type = show ? "text" : "password";
+    $toggle.innerHTML = show ? eyeOffSVG : eyeOpenSVG;
+    $toggle.setAttribute("aria-label", show ? "隐藏密码" : "显示密码");
+    $input.focus();
+  });
+
+  $form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const val = $input.value.trim();
+    if (!val) {
+      showError("请输入访问密码");
+      return;
+    }
+    if (val !== AUTH_CODE) {
+      $input.value = "";
+      showError("密码不正确，请重新输入");
+      return;
+    }
+
+    clearError();
+    saveAuthUnlocked();
+    $input.disabled = true;
+    $toggle.disabled = true;
+    $submit.disabled = true;
+    $gate.classList.add("leaving");
+    document.documentElement.classList.add("unlocked");
+    initApp();
+    setTimeout(() => $gate.remove(), 300);
+  });
+
+  $input.focus();
+}
+
+setupAuthGate();

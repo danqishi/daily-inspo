@@ -11,9 +11,32 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="每日灵感">
 <meta name="theme-color" content="#24213a">
+<script>
+(function(){try{if(localStorage.getItem("daily-inspo:unlocked")==="1")document.documentElement.classList.add("unlocked");}catch(e){}})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="auth-gate" role="dialog" aria-modal="true" aria-label="每日灵感访问验证">
+  <div class="gate-box">
+    <div class="gate-mark" aria-hidden="true">✦</div>
+    <h1 class="gate-title">每日灵感</h1>
+    <p class="gate-sub">请输入访问密码以进入页面</p>
+    <form id="gateForm" novalidate>
+      <div class="gate-field" id="gateField">
+        <input id="gateInput" type="password" inputmode="numeric" autocomplete="off" placeholder="输入访问密码" aria-label="访问密码" aria-describedby="gateMsg">
+        <button type="button" id="gateToggle" class="gate-eye" aria-label="显示密码">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </button>
+      </div>
+      <button type="submit" class="gate-btn" id="gateSubmit">解锁进入</button>
+      <p id="gateMsg" class="gate-msg">验证通过后本设备将自动免密进入</p>
+    </form>
+  </div>
+</div>
 <header class="top">
   <a class="brand" href="#/">✦ 每日灵感</a>
   <nav>

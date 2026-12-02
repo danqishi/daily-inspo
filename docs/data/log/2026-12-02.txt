@@ -1,0 +1,50 @@
+00:35:11 生成 2026-12-02（周三），AI：deepseek/deepseek-flash
+00:35:11 🤖 AI 创意视频
+00:35:11   搜索 #1：AI 短片 创意 脑洞 可灵 即梦 海螺 生成
+00:35:12   搜索 #2：AI music video creative generated
+00:35:33   完成，1 条
+00:35:36 ✨ 创意视频
+00:35:37   Vimeo Staff Picks：8 条未推过
+00:35:39   搜索 #3：剪辑 节奏 蒙太奇 创意短片
+00:35:41   搜索 #4：editing montage match cut short film
+00:36:03   完成，1 条
+00:36:06 🛠 AI 视频和图片制作资讯
+00:36:06   搜索 #5：可灵 即梦 海螺 Vidu AI视频 新功能 更新
+00:36:08   搜索 #6：Runway Veo Sora Kling AI video new feature update
+00:36:11   搜索 #7：AI image generator new model update Midjourney Flux Gemini
+00:36:26   完成，2 条
+00:36:29 🔥 抖音热梗
+00:36:30   热榜 douyin：50 条
+00:36:30   搜索 #8：抖音 热梗 盘点 本周
+00:36:31   搜索 #9：抖音 新梗 爆火
+00:37:10   搜索 #10：我做表情你配音挑战 是什么梗 出处
+00:37:11   搜索 #11：抖音 我做表情你配音挑战
+00:37:18   完成，1 条
+00:37:21 🎵 抖音热门音乐
+00:37:22   网易云网络热歌榜：10 首
+00:37:22   网易云飙升榜：99 首
+00:37:22   搜索 #12：抖音 热门 BGM 台词 音频 最近
+00:37:37   完成，2 条
+00:37:40 🎨 设计风格
+00:37:54   搜索 #13：Pixel art illustration examples
+00:37:57   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+00:38:15   配图：检查 4 张，不合格 0 张，留下 4 张
+00:38:55   完成，2 条
+00:38:58 🎼 音乐风格和乐器
+00:39:19   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+00:39:21   配图：检查 0 张，不合格 0 张，留下 0 张
+00:39:21   完成，2 条
+00:39:24 🖼 摄影和画作
+00:39:25   搜索 #14：[Large Figures on the North Porch, Chartres Cathedral] Henri-Jean-Louis Le Secq 1852 Met museum
+00:39:36   完成，1 条
+00:39:39 🎬 导演、电影和配乐
+00:41:09   配乐没核实到：The Belt of Faith / Jung Jae-il
+00:41:33   完成，3 条
+00:41:36 ✒️ 每日一句
+00:42:12   搜索 #15："我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。" 鲁迅
+00:42:14   完成，1 条
+00:42:17 📚 双男主小说
+00:42:20   扫文：标签「强强」找到 5 本候选
+00:42:49   完成，2 条
+00:42:52 完成：ok，用了 15 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-02.json
+

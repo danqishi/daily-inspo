@@ -32,7 +32,8 @@
    "https://www.youtube.com/watch?v=sbi19GMk19c",
    "https://www.youtube.com/watch?v=9zuhVLvKfsI",
    "https://www.bilibili.com/video/BV16m4y1v76g",
-   "https://www.youtube.com/watch?v=T26L2L04fzU"
+   "https://www.youtube.com/watch?v=T26L2L04fzU",
+   "http://www.bilibili.com/video/BV1sgWC6ZE9b"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -67,7 +68,8 @@
    "https://vimeo.com/1249436870",
    "https://vimeo.com/1244824326",
    "https://www.digitaling.com/projects/250018.html",
-   "https://www.digitaling.com/projects/363488.html"
+   "https://www.digitaling.com/projects/363488.html",
+   "https://vimeo.com/1251542905"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -119,7 +121,9 @@
    "https://aivideoagent.app/zh/blog/consistent-characters-in-ai-video",
    "https://kuku.baidu.com/landing/tscp_doc/2cb95bbaddd0903859014df5d99e2d1f",
    "https://x.com/xaiwind/status/2126647943226937810",
-   "https://github.com/zaylora/video-canvas"
+   "https://github.com/zaylora/video-canvas",
+   "https://medium.com/@asad101/the-50-ai-tools-that-actually-earned-their-place-in-2026-07bacba52f79",
+   "https://www.cined.com/kling-4-0-magi-2-pika-enact-topview-ai-video-tools-filmmakers"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -144,7 +148,8 @@
    "康康舞曲乐器对弹挑战",
    "换我画地为牢了",
    "弗雷尔卓德神曲",
-   "大宋舞王丝滑摇"
+   "大宋舞王丝滑摇",
+   "我做表情你配音挑战"
   ],
   "hot_music": [
    "恋人",
@@ -196,7 +201,9 @@
    "lonelyxmas",
    "晚风",
    "污点证人",
-   "吻得太逼真"
+   "吻得太逼真",
+   "佛前求了千百遍",
+   "慢冷"
   ],
   "artwork": [
    437326,
@@ -231,7 +238,8 @@
    266480,
    39901,
    266644,
-   435853
+   435853,
+   266284
   ],
   "novel": [
    "4916",
@@ -291,7 +299,9 @@
    "36660",
    "cp:596837",
    "2065",
-   "jj:2537977"
+   "jj:2537977",
+   "552",
+   "cp:2182160"
   ],
   "novel_rejected": [
    "46670",
@@ -358,7 +368,8 @@
    "陈英雄",
    "河濑直美",
    "相米慎二",
-   "克莱尔·德尼"
+   "克莱尔·德尼",
+   "李沧东"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -389,7 +400,8 @@
    "Latika's Theme",
    "Death Is the Road to Awe",
    "Silent Love",
-   "Comptine d'un autre été: L'après-midi"
+   "Comptine d'un autre été: L'après-midi",
+   "La vita è bella"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -448,7 +460,9 @@
    "希特勒的骑士",
    "丧病小区保卫战",
    "世界之灰",
-   "我来自平行世界"
+   "我来自平行世界",
+   "情歌",
+   "误剑"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -478,7 +492,8 @@
    "自去自来堂上燕，相亲相近水中鸥。",
    "死去何所道，托体同山阿。",
    "On n'est pas sérieux, quand on a dix-sept ans.",
-   "对此结中肠，义往难复留。"
+   "对此结中肠，义往难复留。",
+   "我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。"
   ],
   "posters": [
    "迷魂记",
@@ -490,13 +505,13 @@
    "黄色潜水艇",
    "教父",
    "月之暗面",
-   "桃色血案"
+   "桃色血案",
+   "媒介即按摩"
   ]
  },
  "finance_count": {},
- "design_index": 34,
+ "design_index": 35,
  "recent_music_styles": [
-  "Funk",
   "Jersey club",
   "Future bass",
   "Flamenco",
@@ -525,10 +540,10 @@
   "Classic rock",
   "Bluegrass",
   "Tango",
-  "Emo"
+  "Emo",
+  "House"
  ],
  "recent_instruments": [
-  "Bass guitar",
   "Marimba",
   "Violin",
   "Timpani",
@@ -557,7 +572,8 @@
   "Xiao flute",
   "Celesta",
   "Mandolin",
-  "Cajon"
+  "Cajon",
+  "Xylophone"
  ],
- "artwork_toggle": 33
+ "artwork_toggle": 34
 }

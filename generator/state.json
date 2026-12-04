@@ -34,7 +34,8 @@
    "https://www.bilibili.com/video/BV16m4y1v76g",
    "https://www.youtube.com/watch?v=T26L2L04fzU",
    "http://www.bilibili.com/video/BV1sgWC6ZE9b",
-   "https://www.douyin.com/video/7671487197152808207"
+   "https://www.douyin.com/video/7671487197152808207",
+   "https://www.youtube.com/watch?v=KyLD1eC63SI"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -71,7 +72,8 @@
    "https://www.digitaling.com/projects/250018.html",
    "https://www.digitaling.com/projects/363488.html",
    "https://vimeo.com/1251542905",
-   "https://vimeo.com/1207933620"
+   "https://vimeo.com/1207933620",
+   "https://vimeo.com/1251696046"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -127,7 +129,9 @@
    "https://medium.com/@asad101/the-50-ai-tools-that-actually-earned-their-place-in-2026-07bacba52f79",
    "https://www.cined.com/kling-4-0-magi-2-pika-enact-topview-ai-video-tools-filmmakers",
    "https://pollo.ai/zh/m/magi-2",
-   "https://cloud.baidu.com/article/11395488"
+   "https://cloud.baidu.com/article/11395488",
+   "https://chuangai.xyz/blog/image-to-video-first-last-frame-tutorial",
+   "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -154,7 +158,8 @@
    "弗雷尔卓德神曲",
    "大宋舞王丝滑摇",
    "我做表情你配音挑战",
-   "不烧心"
+   "不烧心",
+   "紫荆花盛开乐器合奏挑战"
   ],
   "hot_music": [
    "恋人",
@@ -210,7 +215,9 @@
    "佛前求了千百遍",
    "慢冷",
    "两个我们",
-   "Chemtrails Over The Country Club"
+   "Chemtrails Over The Country Club",
+   "Love is Blind",
+   "Pale Moonlight"
   ],
   "artwork": [
    437326,
@@ -247,7 +254,8 @@
    266644,
    435853,
    266284,
-   436838
+   436838,
+   266983
   ],
   "novel": [
    "4916",
@@ -311,7 +319,9 @@
    "552",
    "cp:2182160",
    "77942",
-   "jj:2779249"
+   "jj:2779249",
+   "49593",
+   "cp:1248785"
   ],
   "novel_rejected": [
    "46670",
@@ -348,7 +358,8 @@
    "4587",
    "cp:141614",
    "jj:4022679",
-   "jj:5474219"
+   "jj:5474219",
+   "44364"
   ],
   "film_directors": [
    "杜琪峰",
@@ -381,7 +392,8 @@
    "相米慎二",
    "克莱尔·德尼",
    "李沧东",
-   "张作骥"
+   "张作骥",
+   "巴赫曼·戈巴迪"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -414,7 +426,8 @@
    "Silent Love",
    "Comptine d'un autre été: L'après-midi",
    "La vita è bella",
-   "The Eternal Vow"
+   "The Eternal Vow",
+   "Once Upon a Time in the West"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -477,7 +490,9 @@
    "情歌",
    "误剑",
    "服了生育刑的alpha",
-   "天下第一伪君子重生"
+   "天下第一伪君子重生",
+   "迷途",
+   "不臣之心"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -509,7 +524,8 @@
    "On n'est pas sérieux, quand on a dix-sept ans.",
    "对此结中肠，义往难复留。",
    "我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。",
-   "这才知道我的全部努力／不过完成了普通的生活"
+   "这才知道我的全部努力／不过完成了普通的生活",
+   "The worst is not\nSo long as we can say \"This is the worst.\""
   ],
   "posters": [
    "迷魂记",
@@ -523,13 +539,13 @@
    "月之暗面",
    "桃色血案",
    "媒介即按摩",
-   "大白鲨"
+   "大白鲨",
+   "《深红之王的宫廷》"
   ]
  },
  "finance_count": {},
- "design_index": 36,
+ "design_index": 37,
  "recent_music_styles": [
-  "Future bass",
   "Flamenco",
   "Trance",
   "Blues",
@@ -558,10 +574,10 @@
   "Tango",
   "Emo",
   "House",
-  "Mandopop"
+  "Mandopop",
+  "Indie rock"
  ],
  "recent_instruments": [
-  "Violin",
   "Timpani",
   "Hammond organ",
   "Harp",
@@ -590,7 +606,8 @@
   "Mandolin",
   "Cajon",
   "Xylophone",
-  "Flute"
+  "Flute",
+  "Piano"
  ],
- "artwork_toggle": 35
+ "artwork_toggle": 36
 }

@@ -35,7 +35,8 @@
    "https://www.youtube.com/watch?v=T26L2L04fzU",
    "http://www.bilibili.com/video/BV1sgWC6ZE9b",
    "https://www.douyin.com/video/7671487197152808207",
-   "https://www.youtube.com/watch?v=KyLD1eC63SI"
+   "https://www.youtube.com/watch?v=KyLD1eC63SI",
+   "https://www.youtube.com/watch?v=0TXvJvAE4lo"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -73,7 +74,8 @@
    "https://www.digitaling.com/projects/363488.html",
    "https://vimeo.com/1251542905",
    "https://vimeo.com/1207933620",
-   "https://vimeo.com/1251696046"
+   "https://vimeo.com/1251696046",
+   "https://www.digitaling.com/projects/23248.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -255,7 +257,8 @@
    435853,
    266284,
    436838,
-   266983
+   266983,
+   435739
   ],
   "novel": [
    "4916",
@@ -321,7 +324,9 @@
    "77942",
    "jj:2779249",
    "49593",
-   "cp:1248785"
+   "cp:1248785",
+   "41362",
+   "jj:2640196"
   ],
   "novel_rejected": [
    "46670",
@@ -359,7 +364,8 @@
    "cp:141614",
    "jj:4022679",
    "jj:5474219",
-   "44364"
+   "44364",
+   "8337"
   ],
   "film_directors": [
    "杜琪峰",
@@ -393,7 +399,8 @@
    "克莱尔·德尼",
    "李沧东",
    "张作骥",
-   "巴赫曼·戈巴迪"
+   "巴赫曼·戈巴迪",
+   "阿莉切·罗尔瓦赫尔"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -427,7 +434,8 @@
    "Comptine d'un autre été: L'après-midi",
    "La vita è bella",
    "The Eternal Vow",
-   "Once Upon a Time in the West"
+   "Once Upon a Time in the West",
+   "La dolce vita"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -492,7 +500,9 @@
    "服了生育刑的alpha",
    "天下第一伪君子重生",
    "迷途",
-   "不臣之心"
+   "不臣之心",
+   "撒野",
+   "新安郡王见闻录"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -525,7 +535,8 @@
    "对此结中肠，义往难复留。",
    "我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。",
    "这才知道我的全部努力／不过完成了普通的生活",
-   "The worst is not\nSo long as we can say \"This is the worst.\""
+   "The worst is not\nSo long as we can say \"This is the worst.\"",
+   "We shall not cease from exploration\nAnd the end of all our exploring\nWill be to arrive where we started\nAnd know the place for the first time."
   ],
   "posters": [
    "迷魂记",
@@ -540,13 +551,13 @@
    "桃色血案",
    "媒介即按摩",
    "大白鲨",
-   "《深红之王的宫廷》"
+   "《深红之王的宫廷》",
+   "奇幻星球"
   ]
  },
  "finance_count": {},
- "design_index": 37,
+ "design_index": 38,
  "recent_music_styles": [
-  "Flamenco",
   "Trance",
   "Blues",
   "Disco",
@@ -575,10 +586,10 @@
   "Emo",
   "House",
   "Mandopop",
-  "Indie rock"
+  "Indie rock",
+  "Chinese traditional music"
  ],
  "recent_instruments": [
-  "Timpani",
   "Hammond organ",
   "Harp",
   "Electric guitar",
@@ -607,7 +618,8 @@
   "Cajon",
   "Xylophone",
   "Flute",
-  "Piano"
+  "Piano",
+  "Marimba"
  ],
- "artwork_toggle": 36
+ "artwork_toggle": 37
 }

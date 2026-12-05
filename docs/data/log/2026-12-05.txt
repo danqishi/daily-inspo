@@ -1,0 +1,39 @@
+04:07:33 生成 2026-12-05（周六），AI：deepseek/deepseek-flash
+04:07:33 🤖 AI 创意视频
+04:07:33   搜索 #1：AI 动画短片 画风 惊艳
+04:07:33   搜索 #2：AI music video creative generated
+04:07:37   失效，跳过：https://www.youtube.com/watch?v=MMalzC_Ai5E
+04:07:44   完成，1 条
+04:07:47 ✨ 创意视频
+04:07:47   Vimeo Staff Picks：8 条未推过
+04:07:49   搜索 #3：一镜到底 伪纪录片 实验短片
+04:07:50   搜索 #4：one take mockumentary experimental short film
+04:08:10   完成，1 条
+04:08:13 🎨 设计风格
+04:08:24   搜索 #5：Shanghai calendar poster 1930s poster examples
+04:08:28   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+04:08:34   配图：检查 2 张，不合格 0 张，留下 2 张
+04:08:52   完成，2 条
+04:08:55 🎼 音乐风格和乐器
+04:09:05   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+04:09:06   配图：检查 0 张，不合格 0 张，留下 0 张
+04:09:06   完成，2 条
+04:09:09 🖼 摄影和画作
+04:09:11   搜索 #6：The Toilette of Venus François Boucher 1751 Met museum
+04:09:14   看图描述失败，改用文字资料：BadRequestError: Error code: 400 - 系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。
+04:09:24   完成，1 条
+04:09:27 🎬 导演、电影和配乐
+04:09:51   电影没核实到：The Hole / Michelangelo Frammartino
+04:10:13   完成，3 条
+04:10:16 ✒️ 每日一句
+04:10:36   搜索 #7："We shall not cease from exploration
+And the end of all our exploring
+Will be to arrive where we started
+And know the place for the first time." T.S.艾略特
+04:10:38   完成，1 条
+04:10:41 📚 双男主小说
+04:10:47   扫文：标签「强强」找到 9 本候选
+04:10:58   《骑士之歌(圣战之歌)》模型判断不推荐：这是一受多攻（七攻一受）的NP后宫文，不算「两位男性主角谈恋爱」的双男主文；且结局是NP还是1V1、有没有BE在读者中说法不一（有1v1标签、也有读者担心BE），对明确排斥BE的读者风险太高。
+04:11:25   完成，2 条
+04:11:28 完成：ok，用了 7 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-05.json
+

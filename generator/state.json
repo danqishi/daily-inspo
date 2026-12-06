@@ -36,7 +36,8 @@
    "http://www.bilibili.com/video/BV1sgWC6ZE9b",
    "https://www.douyin.com/video/7671487197152808207",
    "https://www.youtube.com/watch?v=KyLD1eC63SI",
-   "https://www.youtube.com/watch?v=0TXvJvAE4lo"
+   "https://www.youtube.com/watch?v=0TXvJvAE4lo",
+   "https://www.youtube.com/watch?v=2cqcUvAsouc"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -75,7 +76,8 @@
    "https://vimeo.com/1251542905",
    "https://vimeo.com/1207933620",
    "https://vimeo.com/1251696046",
-   "https://www.digitaling.com/projects/23248.html"
+   "https://www.digitaling.com/projects/23248.html",
+   "https://vimeo.com/1231622682"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -258,7 +260,8 @@
    266284,
    436838,
    266983,
-   435739
+   435739,
+   282190
   ],
   "novel": [
    "4916",
@@ -326,7 +329,9 @@
    "49593",
    "cp:1248785",
    "41362",
-   "jj:2640196"
+   "jj:2640196",
+   "5425",
+   "cp:139599"
   ],
   "novel_rejected": [
    "46670",
@@ -365,7 +370,9 @@
    "jj:4022679",
    "jj:5474219",
    "44364",
-   "8337"
+   "8337",
+   "cp:1245846",
+   "cp:1072202"
   ],
   "film_directors": [
    "杜琪峰",
@@ -400,7 +407,8 @@
    "李沧东",
    "张作骥",
    "巴赫曼·戈巴迪",
-   "阿莉切·罗尔瓦赫尔"
+   "阿莉切·罗尔瓦赫尔",
+   "阿基·考里斯马基"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -435,7 +443,8 @@
    "La vita è bella",
    "The Eternal Vow",
    "Once Upon a Time in the West",
-   "La dolce vita"
+   "La dolce vita",
+   "Bathroom Dance"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -502,7 +511,9 @@
    "迷途",
    "不臣之心",
    "撒野",
-   "新安郡王见闻录"
+   "新安郡王见闻录",
+   "春",
+   "魔方七日梦"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -536,7 +547,8 @@
    "我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。",
    "这才知道我的全部努力／不过完成了普通的生活",
    "The worst is not\nSo long as we can say \"This is the worst.\"",
-   "We shall not cease from exploration\nAnd the end of all our exploring\nWill be to arrive where we started\nAnd know the place for the first time."
+   "We shall not cease from exploration\nAnd the end of all our exploring\nWill be to arrive where we started\nAnd know the place for the first time.",
+   "春心莫共花争发，一寸相思一寸灰。"
   ],
   "posters": [
    "迷魂记",
@@ -552,13 +564,13 @@
    "媒介即按摩",
    "大白鲨",
    "《深红之王的宫廷》",
-   "奇幻星球"
+   "奇幻星球",
+   "异形"
   ]
  },
  "finance_count": {},
- "design_index": 38,
+ "design_index": 39,
  "recent_music_styles": [
-  "Trance",
   "Blues",
   "Disco",
   "Trip hop",
@@ -587,10 +599,10 @@
   "House",
   "Mandopop",
   "Indie rock",
-  "Chinese traditional music"
+  "Chinese traditional music",
+  "J-pop"
  ],
  "recent_instruments": [
-  "Hammond organ",
   "Harp",
   "Electric guitar",
   "Sheng",
@@ -619,7 +631,8 @@
   "Xylophone",
   "Flute",
   "Piano",
-  "Marimba"
+  "Marimba",
+  "Dombra"
  ],
- "artwork_toggle": 37
+ "artwork_toggle": 38
 }

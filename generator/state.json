@@ -37,7 +37,8 @@
    "https://www.douyin.com/video/7671487197152808207",
    "https://www.youtube.com/watch?v=KyLD1eC63SI",
    "https://www.youtube.com/watch?v=0TXvJvAE4lo",
-   "https://www.youtube.com/watch?v=2cqcUvAsouc"
+   "https://www.youtube.com/watch?v=2cqcUvAsouc",
+   "https://www.youtube.com/watch?v=rj5BAJQkygU"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -77,7 +78,8 @@
    "https://vimeo.com/1207933620",
    "https://vimeo.com/1251696046",
    "https://www.digitaling.com/projects/23248.html",
-   "https://vimeo.com/1231622682"
+   "https://vimeo.com/1231622682",
+   "https://vimeo.com/1250129678"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -135,7 +137,9 @@
    "https://pollo.ai/zh/m/magi-2",
    "https://cloud.baidu.com/article/11395488",
    "https://chuangai.xyz/blog/image-to-video-first-last-frame-tutorial",
-   "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide"
+   "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide",
+   "https://cloud.baidu.com/article/11478780",
+   "https://zhouzi.icu/blog/awesome/ai"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -221,7 +225,9 @@
    "两个我们",
    "Chemtrails Over The Country Club",
    "Love is Blind",
-   "Pale Moonlight"
+   "Pale Moonlight",
+   "我还想她",
+   "疯凉话（小孩呀你要听话）"
   ],
   "artwork": [
    437326,
@@ -261,7 +267,8 @@
    436838,
    266983,
    435739,
-   282190
+   282190,
+   436037
   ],
   "novel": [
    "4916",
@@ -331,7 +338,9 @@
    "41362",
    "jj:2640196",
    "5425",
-   "cp:139599"
+   "cp:139599",
+   "93218",
+   "jj:5356307"
   ],
   "novel_rejected": [
    "46670",
@@ -372,7 +381,9 @@
    "44364",
    "8337",
    "cp:1245846",
-   "cp:1072202"
+   "cp:1072202",
+   "jj:8502913",
+   "jj:3704522"
   ],
   "film_directors": [
    "杜琪峰",
@@ -408,7 +419,8 @@
    "张作骥",
    "巴赫曼·戈巴迪",
    "阿莉切·罗尔瓦赫尔",
-   "阿基·考里斯马基"
+   "阿基·考里斯马基",
+   "阿列克谢·日尔曼"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -444,7 +456,8 @@
    "The Eternal Vow",
    "Once Upon a Time in the West",
    "La dolce vita",
-   "Bathroom Dance"
+   "Bathroom Dance",
+   "Blade Runner Blues"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -513,7 +526,9 @@
    "撒野",
    "新安郡王见闻录",
    "春",
-   "魔方七日梦"
+   "魔方七日梦",
+   "清平梦华录",
+   "朕驾崩后转生为奶酷高中生炸翻无限游戏"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -548,7 +563,8 @@
    "这才知道我的全部努力／不过完成了普通的生活",
    "The worst is not\nSo long as we can say \"This is the worst.\"",
    "We shall not cease from exploration\nAnd the end of all our exploring\nWill be to arrive where we started\nAnd know the place for the first time.",
-   "春心莫共花争发，一寸相思一寸灰。"
+   "春心莫共花争发，一寸相思一寸灰。",
+   "Если выпало в Империи родиться,\nлучше жить в глухой провинции у моря."
   ],
   "posters": [
    "迷魂记",
@@ -565,13 +581,13 @@
    "大白鲨",
    "《深红之王的宫廷》",
    "奇幻星球",
-   "异形"
+   "异形",
+   "未知欢愉"
   ]
  },
  "finance_count": {},
- "design_index": 39,
+ "design_index": 40,
  "recent_music_styles": [
-  "Blues",
   "Disco",
   "Trip hop",
   "Swing jazz",
@@ -600,10 +616,10 @@
   "Mandopop",
   "Indie rock",
   "Chinese traditional music",
-  "J-pop"
+  "J-pop",
+  "Hindustani classical music"
  ],
  "recent_instruments": [
-  "Harp",
   "Electric guitar",
   "Sheng",
   "Bianzhong bells",
@@ -632,7 +648,8 @@
   "Flute",
   "Piano",
   "Marimba",
-  "Dombra"
+  "Dombra",
+  "Rhodes electric piano"
  ],
- "artwork_toggle": 38
+ "artwork_toggle": 39
 }

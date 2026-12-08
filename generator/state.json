@@ -38,7 +38,8 @@
    "https://www.youtube.com/watch?v=KyLD1eC63SI",
    "https://www.youtube.com/watch?v=0TXvJvAE4lo",
    "https://www.youtube.com/watch?v=2cqcUvAsouc",
-   "https://www.youtube.com/watch?v=rj5BAJQkygU"
+   "https://www.youtube.com/watch?v=rj5BAJQkygU",
+   "https://www.youtube.com/watch?v=3qwfZ6KJ1xc"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -79,7 +80,8 @@
    "https://vimeo.com/1251696046",
    "https://www.digitaling.com/projects/23248.html",
    "https://vimeo.com/1231622682",
-   "https://vimeo.com/1250129678"
+   "https://vimeo.com/1250129678",
+   "https://vimeo.com/1251935598"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -139,7 +141,9 @@
    "https://chuangai.xyz/blog/image-to-video-first-last-frame-tutorial",
    "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide",
    "https://cloud.baidu.com/article/11478780",
-   "https://zhouzi.icu/blog/awesome/ai"
+   "https://zhouzi.icu/blog/awesome/ai",
+   "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+   "https://pexo.ai/blog/what-is-flux-3-1-image-0644"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -167,7 +171,8 @@
    "大宋舞王丝滑摇",
    "我做表情你配音挑战",
    "不烧心",
-   "紫荆花盛开乐器合奏挑战"
+   "紫荆花盛开乐器合奏挑战",
+   "魅魔系统"
   ],
   "hot_music": [
    "恋人",
@@ -227,7 +232,9 @@
    "Love is Blind",
    "Pale Moonlight",
    "我还想她",
-   "疯凉话（小孩呀你要听话）"
+   "疯凉话（小孩呀你要听话）",
+   "小城良方",
+   "25°C"
   ],
   "artwork": [
    437326,
@@ -268,7 +275,8 @@
    266983,
    435739,
    282190,
-   436037
+   436037,
+   459088
   ],
   "novel": [
    "4916",
@@ -340,7 +348,8 @@
    "5425",
    "cp:139599",
    "93218",
-   "jj:5356307"
+   "jj:5356307",
+   "cp:27429"
   ],
   "novel_rejected": [
    "46670",
@@ -383,7 +392,9 @@
    "cp:1245846",
    "cp:1072202",
    "jj:8502913",
-   "jj:3704522"
+   "jj:3704522",
+   "1752",
+   "cp:27298"
   ],
   "film_directors": [
    "杜琪峰",
@@ -420,7 +431,8 @@
    "巴赫曼·戈巴迪",
    "阿莉切·罗尔瓦赫尔",
    "阿基·考里斯马基",
-   "阿列克谢·日尔曼"
+   "阿列克谢·日尔曼",
+   "利桑德罗·阿隆索"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -457,7 +469,8 @@
    "Once Upon a Time in the West",
    "La dolce vita",
    "Bathroom Dance",
-   "Blade Runner Blues"
+   "Blade Runner Blues",
+   "Long, Long Time Ago"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -528,7 +541,8 @@
    "春",
    "魔方七日梦",
    "清平梦华录",
-   "朕驾崩后转生为奶酷高中生炸翻无限游戏"
+   "朕驾崩后转生为奶酷高中生炸翻无限游戏",
+   "他的人设不太行"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -564,7 +578,8 @@
    "The worst is not\nSo long as we can say \"This is the worst.\"",
    "We shall not cease from exploration\nAnd the end of all our exploring\nWill be to arrive where we started\nAnd know the place for the first time.",
    "春心莫共花争发，一寸相思一寸灰。",
-   "Если выпало в Империи родиться,\nлучше жить в глухой провинции у моря."
+   "Если выпало в Империи родиться,\nлучше жить в глухой провинции у моря.",
+   "低徊愧人子，不敢叹风尘。"
   ],
   "posters": [
    "迷魂记",
@@ -582,13 +597,13 @@
    "《深红之王的宫廷》",
    "奇幻星球",
    "异形",
-   "未知欢愉"
+   "未知欢愉",
+   "卡里加里博士的小屋"
   ]
  },
  "finance_count": {},
- "design_index": 40,
+ "design_index": 41,
  "recent_music_styles": [
-  "Disco",
   "Trip hop",
   "Swing jazz",
   "Cumbia",
@@ -617,10 +632,10 @@
   "Indie rock",
   "Chinese traditional music",
   "J-pop",
-  "Hindustani classical music"
+  "Hindustani classical music",
+  "Folk"
  ],
  "recent_instruments": [
-  "Electric guitar",
   "Sheng",
   "Bianzhong bells",
   "Pipa",
@@ -649,7 +664,8 @@
   "Piano",
   "Marimba",
   "Dombra",
-  "Rhodes electric piano"
+  "Rhodes electric piano",
+  "Guqin"
  ],
- "artwork_toggle": 39
+ "artwork_toggle": 40
 }

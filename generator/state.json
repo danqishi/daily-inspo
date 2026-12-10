@@ -40,7 +40,8 @@
    "https://www.youtube.com/watch?v=2cqcUvAsouc",
    "https://www.youtube.com/watch?v=rj5BAJQkygU",
    "https://www.youtube.com/watch?v=3qwfZ6KJ1xc",
-   "https://www.youtube.com/watch?v=Spn3m3lLvmw"
+   "https://www.youtube.com/watch?v=Spn3m3lLvmw",
+   "https://www.bilibili.com/video/BV1rLR6Y4EhY"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -83,7 +84,8 @@
    "https://vimeo.com/1231622682",
    "https://vimeo.com/1250129678",
    "https://vimeo.com/1251935598",
-   "https://www.digitaling.com/projects/338281.html"
+   "https://www.digitaling.com/projects/338281.html",
+   "https://vimeo.com/1253616377"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -147,7 +149,9 @@
    "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
    "https://pexo.ai/blog/what-is-flux-3-1-image-0644",
    "https://www.leungsir.net/%E5%91%8A%E5%88%A5%E8%AA%B2%E9%87%91%EF%BC%81%E7%B2%BE%E9%81%B8%E4%B8%89%E6%AC%BE%E7%84%A1%E9%99%90%E5%85%8D%E8%B2%BBai%E5%BD%B1%E7%89%87%E8%A3%BD%E4%BD%9C%E5%B7%A5%E5%85%B7%E6%B7%B1%E5%BA%A6%E5%AF%A6",
-   "https://www.dahuaai.com/prompts"
+   "https://www.dahuaai.com/prompts",
+   "https://x.com/FreedomAIG/status/2128863143384502731",
+   "https://seedvr2.net/blog/upscale-sora-kling-runway-veo-ai-video-4k-2026"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -177,7 +181,8 @@
    "不烧心",
    "紫荆花盛开乐器合奏挑战",
    "魅魔系统",
-   "雀食蟀"
+   "雀食蟀",
+   "美术生先过这关调色挑战"
   ],
   "hot_music": [
    "恋人",
@@ -240,7 +245,9 @@
    "疯凉话（小孩呀你要听话）",
    "小城良方",
    "25°C",
-   "情绪河流"
+   "情绪河流",
+   "心动一半",
+   "失忆"
   ],
   "artwork": [
    437326,
@@ -283,7 +290,8 @@
    282190,
    436037,
    459088,
-   436840
+   436840,
+   265904
   ],
   "novel": [
    "4916",
@@ -358,7 +366,9 @@
    "jj:5356307",
    "cp:27429",
    "676",
-   "jj:4891358"
+   "jj:4891358",
+   "1570",
+   "cp:1259864"
   ],
   "novel_rejected": [
    "46670",
@@ -442,7 +452,8 @@
    "阿基·考里斯马基",
    "阿列克谢·日尔曼",
    "利桑德罗·阿隆索",
-   "特伦斯·戴维斯"
+   "特伦斯·戴维斯",
+   "查尔斯·伯内特"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -481,7 +492,8 @@
    "Bathroom Dance",
    "Blade Runner Blues",
    "Long, Long Time Ago",
-   "The Third Man Theme"
+   "The Third Man Theme",
+   "The Middle of the World"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -555,7 +567,9 @@
    "朕驾崩后转生为奶酷高中生炸翻无限游戏",
    "他的人设不太行",
    "弟弟",
-   "穿书后所有人都开始爱我"
+   "穿书后所有人都开始爱我",
+   "吴钩",
+   "我那高岭之花的爱人"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -593,7 +607,8 @@
    "春心莫共花争发，一寸相思一寸灰。",
    "Если выпало в Империи родиться,\nлучше жить в глухой провинции у моря.",
    "低徊愧人子，不敢叹风尘。",
-   "Longtemps, je me suis couché de bonne heure."
+   "Longtemps, je me suis couché de bonne heure.",
+   "于浩歌狂热之际中寒；于天上看见深渊。于一切眼中看见无所有；于无所希望中得救。"
   ],
   "posters": [
    "迷魂记",
@@ -613,13 +628,13 @@
    "异形",
    "未知欢愉",
    "卡里加里博士的小屋",
-   "霍比特人"
+   "霍比特人",
+   "西区故事"
   ]
  },
  "finance_count": {},
- "design_index": 42,
+ "design_index": 43,
  "recent_music_styles": [
-  "Swing jazz",
   "Cumbia",
   "Acid jazz",
   "Trap",
@@ -648,10 +663,10 @@
   "J-pop",
   "Hindustani classical music",
   "Folk",
-  "Neo-soul"
+  "Neo-soul",
+  "R&B"
  ],
  "recent_instruments": [
-  "Bianzhong bells",
   "Pipa",
   "Guzheng",
   "Harmonica",
@@ -680,7 +695,8 @@
   "Dombra",
   "Rhodes electric piano",
   "Guqin",
-  "Hammond organ"
+  "Hammond organ",
+  "Oboe"
  ],
- "artwork_toggle": 41
+ "artwork_toggle": 42
 }

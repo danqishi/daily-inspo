@@ -41,7 +41,8 @@
    "https://www.youtube.com/watch?v=rj5BAJQkygU",
    "https://www.youtube.com/watch?v=3qwfZ6KJ1xc",
    "https://www.youtube.com/watch?v=Spn3m3lLvmw",
-   "https://www.bilibili.com/video/BV1rLR6Y4EhY"
+   "https://www.bilibili.com/video/BV1rLR6Y4EhY",
+   "https://www.youtube.com/watch?v=N7ScRC3JUz8"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -85,7 +86,8 @@
    "https://vimeo.com/1250129678",
    "https://vimeo.com/1251935598",
    "https://www.digitaling.com/projects/338281.html",
-   "https://vimeo.com/1253616377"
+   "https://vimeo.com/1253616377",
+   "https://vimeo.com/1251800528"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -151,7 +153,9 @@
    "https://www.leungsir.net/%E5%91%8A%E5%88%A5%E8%AA%B2%E9%87%91%EF%BC%81%E7%B2%BE%E9%81%B8%E4%B8%89%E6%AC%BE%E7%84%A1%E9%99%90%E5%85%8D%E8%B2%BBai%E5%BD%B1%E7%89%87%E8%A3%BD%E4%BD%9C%E5%B7%A5%E5%85%B7%E6%B7%B1%E5%BA%A6%E5%AF%A6",
    "https://www.dahuaai.com/prompts",
    "https://x.com/FreedomAIG/status/2128863143384502731",
-   "https://seedvr2.net/blog/upscale-sora-kling-runway-veo-ai-video-4k-2026"
+   "https://seedvr2.net/blog/upscale-sora-kling-runway-veo-ai-video-4k-2026",
+   "https://www.yjpoo.com/site/7933.html",
+   "https://x.com/hiwise_aigc/status/2130959122480988268"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -182,7 +186,8 @@
    "紫荆花盛开乐器合奏挑战",
    "魅魔系统",
    "雀食蟀",
-   "美术生先过这关调色挑战"
+   "美术生先过这关调色挑战",
+   "假如热梗都变成出土文物"
   ],
   "hot_music": [
    "恋人",
@@ -247,7 +252,9 @@
    "25°C",
    "情绪河流",
    "心动一半",
-   "失忆"
+   "失忆",
+   "未出现传闻",
+   "小熊"
   ],
   "artwork": [
    437326,
@@ -291,7 +298,8 @@
    436037,
    459088,
    436840,
-   265904
+   265904,
+   44696
   ],
   "novel": [
    "4916",
@@ -368,7 +376,9 @@
    "676",
    "jj:4891358",
    "1570",
-   "cp:1259864"
+   "cp:1259864",
+   "50",
+   "jj:3281713"
   ],
   "novel_rejected": [
    "46670",
@@ -413,7 +423,12 @@
    "jj:8502913",
    "jj:3704522",
    "1752",
-   "cp:27298"
+   "cp:27298",
+   "6517",
+   "43155",
+   "jj:8191826",
+   "jj:6213506",
+   "jj:2211989"
   ],
   "film_directors": [
    "杜琪峰",
@@ -453,7 +468,8 @@
    "阿列克谢·日尔曼",
    "利桑德罗·阿隆索",
    "特伦斯·戴维斯",
-   "查尔斯·伯内特"
+   "查尔斯·伯内特",
+   "杰茜卡·豪丝娜"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -493,7 +509,8 @@
    "Blade Runner Blues",
    "Long, Long Time Ago",
    "The Third Man Theme",
-   "The Middle of the World"
+   "The Middle of the World",
+   "On Earth as It Is in Heaven"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -569,7 +586,9 @@
    "弟弟",
    "穿书后所有人都开始爱我",
    "吴钩",
-   "我那高岭之花的爱人"
+   "我那高岭之花的爱人",
+   "尖白深渊1",
+   "一夜爆红娱乐圈"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -608,7 +627,8 @@
    "Если выпало в Империи родиться,\nлучше жить в глухой провинции у моря.",
    "低徊愧人子，不敢叹风尘。",
    "Longtemps, je me suis couché de bonne heure.",
-   "于浩歌狂热之际中寒；于天上看见深渊。于一切眼中看见无所有；于无所希望中得救。"
+   "于浩歌狂热之际中寒；于天上看见深渊。于一切眼中看见无所有；于无所希望中得救。",
+   "Nicht wie die Welt ist, ist das Mystische, sondern dass sie ist."
   ],
   "posters": [
    "迷魂记",
@@ -629,13 +649,13 @@
    "未知欢愉",
    "卡里加里博士的小屋",
    "霍比特人",
-   "西区故事"
+   "西区故事",
+   "佩珀军士孤独之心俱乐部乐队"
   ]
  },
  "finance_count": {},
- "design_index": 43,
+ "design_index": 44,
  "recent_music_styles": [
-  "Cumbia",
   "Acid jazz",
   "Trap",
   "Reggae",
@@ -664,10 +684,10 @@
   "Hindustani classical music",
   "Folk",
   "Neo-soul",
-  "R&B"
+  "R&B",
+  "Country"
  ],
  "recent_instruments": [
-  "Pipa",
   "Guzheng",
   "Harmonica",
   "Cello",
@@ -696,7 +716,8 @@
   "Rhodes electric piano",
   "Guqin",
   "Hammond organ",
-  "Oboe"
+  "Oboe",
+  "Pipe organ"
  ],
- "artwork_toggle": 42
+ "artwork_toggle": 43
 }

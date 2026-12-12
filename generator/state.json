@@ -42,7 +42,8 @@
    "https://www.youtube.com/watch?v=3qwfZ6KJ1xc",
    "https://www.youtube.com/watch?v=Spn3m3lLvmw",
    "https://www.bilibili.com/video/BV1rLR6Y4EhY",
-   "https://www.youtube.com/watch?v=N7ScRC3JUz8"
+   "https://www.youtube.com/watch?v=N7ScRC3JUz8",
+   "https://www.youtube.com/watch?v=_rDNhWLwQWE"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -87,7 +88,8 @@
    "https://vimeo.com/1251935598",
    "https://www.digitaling.com/projects/338281.html",
    "https://vimeo.com/1253616377",
-   "https://vimeo.com/1251800528"
+   "https://vimeo.com/1251800528",
+   "https://vimeo.com/1243207212"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -299,7 +301,8 @@
    459088,
    436840,
    265904,
-   44696
+   44696,
+   265556
   ],
   "novel": [
    "4916",
@@ -378,7 +381,9 @@
    "1570",
    "cp:1259864",
    "50",
-   "jj:3281713"
+   "jj:3281713",
+   "11805",
+   "cp:1494019"
   ],
   "novel_rejected": [
    "46670",
@@ -469,7 +474,8 @@
    "利桑德罗·阿隆索",
    "特伦斯·戴维斯",
    "查尔斯·伯内特",
-   "杰茜卡·豪丝娜"
+   "杰茜卡·豪丝娜",
+   "娄烨"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -510,7 +516,8 @@
    "Long, Long Time Ago",
    "The Third Man Theme",
    "The Middle of the World",
-   "On Earth as It Is in Heaven"
+   "On Earth as It Is in Heaven",
+   "海の見える街"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -588,7 +595,9 @@
    "吴钩",
    "我那高岭之花的爱人",
    "尖白深渊1",
-   "一夜爆红娱乐圈"
+   "一夜爆红娱乐圈",
+   "契子",
+   "鼻炎beta生活手册"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -628,7 +637,8 @@
    "低徊愧人子，不敢叹风尘。",
    "Longtemps, je me suis couché de bonne heure.",
    "于浩歌狂热之际中寒；于天上看见深渊。于一切眼中看见无所有；于无所希望中得救。",
-   "Nicht wie die Welt ist, ist das Mystische, sondern dass sie ist."
+   "Nicht wie die Welt ist, ist das Mystische, sondern dass sie ist.",
+   "若一志，无听之以耳而听之以心，无听之以心而听之以气。"
   ],
   "posters": [
    "迷魂记",
@@ -650,13 +660,13 @@
    "卡里加里博士的小屋",
    "霍比特人",
    "西区故事",
-   "佩珀军士孤独之心俱乐部乐队"
+   "佩珀军士孤独之心俱乐部乐队",
+   "我在伊朗长大"
   ]
  },
  "finance_count": {},
- "design_index": 44,
+ "design_index": 45,
  "recent_music_styles": [
-  "Acid jazz",
   "Trap",
   "Reggae",
   "Drill",
@@ -685,10 +695,10 @@
   "Folk",
   "Neo-soul",
   "R&B",
-  "Country"
+  "Country",
+  "Gamelan"
  ],
  "recent_instruments": [
-  "Guzheng",
   "Harmonica",
   "Cello",
   "Clarinet",
@@ -717,7 +727,8 @@
   "Guqin",
   "Hammond organ",
   "Oboe",
-  "Pipe organ"
+  "Pipe organ",
+  "Erhu"
  ],
- "artwork_toggle": 43
+ "artwork_toggle": 44
 }

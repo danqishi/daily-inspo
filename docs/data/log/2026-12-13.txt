@@ -1,0 +1,36 @@
+09:55:04 生成 2026-12-13（周日），AI：deepseek/deepseek-flash
+09:55:04 🤖 AI 创意视频
+09:55:04   搜索 #1：AI 动画短片 画风 惊艳
+09:55:05   搜索 #2：AI film festival short film winner
+09:55:11   完成，1 条
+09:55:14 ✨ 创意视频
+09:55:14   Vimeo Staff Picks：7 条未推过
+09:55:15   搜索 #3：高概念 微电影 反转 无台词
+09:55:17   搜索 #4：high concept short film no dialogue
+09:55:43   完成，1 条
+09:55:46 🎨 设计风格
+09:55:54   搜索 #5：Aurora gradient mesh gradient design examples
+09:55:59   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+09:56:00   图片下载失败 https://cdn.tutsplus.com/cdn-cgi/image/width=600/vector/uploads/legacy/tuts/54_V：403 Client Error: Forbidden for url: https://cdn.tutsplus.com/cdn-cgi/image/width=600/vector/uploads/legacy/tuts/54_Vector_Aurora/final.jpg
+09:56:05   图片下载失败 https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=402011585963：cannot identify image file <_io.BytesIO object at 0x71a63baa6fc0>
+09:56:05   配图：检查 3 张，不合格 0 张，留下 3 张
+09:57:20   完成，2 条
+09:57:23 🎼 音乐风格和乐器
+09:57:34   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+09:57:36   配图：检查 1 张，不合格 0 张，留下 1 张
+09:57:36   完成，2 条
+09:57:39 🖼 摄影和画作
+09:57:40   搜索 #6：Young Girl Bathing Auguste Renoir 1892 Met museum
+09:57:43   看图描述失败，改用文字资料：BadRequestError: Error code: 400 - 系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。
+09:57:55   完成，1 条
+09:57:58 🎬 导演、电影和配乐
+09:58:17   完成，3 条
+09:58:20 ✒️ 每日一句
+09:58:33   搜索 #7："独行独坐，独倡独酬还独卧。" 朱淑真
+09:58:34   完成，1 条
+09:58:37 📚 双男主小说
+09:58:41   扫文：标签「强强」找到 6 本候选
+09:59:00   《强宠第一受害者》扫文评分只有 6.17，跳过
+09:59:06   完成，2 条
+09:59:09 完成：ok，用了 7 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-13.json
+

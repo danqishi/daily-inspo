@@ -46,7 +46,8 @@
    "https://www.youtube.com/watch?v=_rDNhWLwQWE",
    "https://www.youtube.com/watch?v=vOkxwslRoFM",
    "https://www.youtube.com/watch?v=F_xhhVEylI0",
-   "https://www.youtube.com/watch?v=znDfsNytuRU"
+   "https://www.youtube.com/watch?v=znDfsNytuRU",
+   "https://www.youtube.com/watch?v=DcQQ8SqTUhc"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -95,7 +96,8 @@
    "https://vimeo.com/1243207212",
    "https://vimeo.com/1250077978",
    "https://vimeo.com/23200726",
-   "https://vimeo.com/1253348279"
+   "https://vimeo.com/1253348279",
+   "https://www.digitaling.com/projects/239371.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -167,7 +169,9 @@
    "https://zhuanlan.zhihu.com/p/2114311850913424832",
    "https://www.threads.com/@dooo.sth.design/post/Dgyq4KliRTF/ai-%E9%96%8B%E6%BA%90%E5%B7%A5%E5%85%B7%E5%AD%B8%E7%BF%92bayue-syjshuixian-prompts-652-stars-javascript-other%E6%B0%B4%E4%BB%99%E7%9A%84ai%E6%8F%90%E7%A4%BA%E8%AF%8D5000-%E4%B8%AD%E6%96%87-ai-",
    "https://www.uisdc.com/happywan",
-   "https://cloud.baidu.com/article/12751500"
+   "https://cloud.baidu.com/article/12751500",
+   "https://x.com/krienknight/status/2132304969135239575",
+   "https://www.csdn.net/detail/weixin_30558697/237699"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -201,7 +205,8 @@
    "美术生先过这关调色挑战",
    "假如热梗都变成出土文物",
    "我的英伦角色加载中",
-   "人类对于奶酪的开发不足1%"
+   "人类对于奶酪的开发不足1%",
+   "你放心我根本没有被杨洋迷倒"
   ],
   "hot_music": [
    "恋人",
@@ -272,7 +277,9 @@
    "唯一",
    "思念说给月亮听",
    "古德寺的夏天没有蝉鸣",
-   "戒断"
+   "戒断",
+   "游京",
+   "幻恋"
   ],
   "artwork": [
    437326,
@@ -321,7 +328,8 @@
    265556,
    459110,
    268621,
-   437455
+   437455,
+   283222
   ],
   "novel": [
    "4916",
@@ -407,7 +415,9 @@
    "jj:7943175",
    "cp:1199696",
    "18186",
-   "cp:2304607"
+   "cp:2304607",
+   "4577",
+   "jj:4965227"
   ],
   "novel_rejected": [
    "46670",
@@ -507,7 +517,8 @@
    "娄烨",
    "萨蒂亚吉特·雷伊",
    "阿彼察邦·韦拉斯哈古",
-   "阿涅斯·瓦尔达"
+   "阿涅斯·瓦尔达",
+   "金知云"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -552,7 +563,8 @@
    "海の見える街",
    "The Godfather Waltz",
    "Scene d'Amour",
-   "Thème de Camille"
+   "Thème de Camille",
+   "あの夏へ"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -637,7 +649,9 @@
    "猫咪报恩是要生崽崽的",
    "天纵骄狂",
    "每天都在和我的男朋友战三观漱冰炭",
-   "侵城"
+   "侵城",
+   "丧野求生指南丧野漫游指南",
+   "娱乐圈娇气包"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -681,7 +695,8 @@
    "若一志，无听之以耳而听之以心，无听之以心而听之以气。",
    "独行独坐，独倡独酬还独卧。",
    "If there be nothing new, but that which is\nHath been before, how are our brains beguiled,\nWhich, labouring for invention, bear amiss\nThe second burden of a former child!",
-   "I am made and remade continually. Different people draw different words from me."
+   "I am made and remade continually. Different people draw different words from me.",
+   "那窒息着我们的是甜蜜的未生即死的言语，"
   ],
   "posters": [
    "迷魂记",
@@ -707,13 +722,13 @@
    "我在伊朗长大",
    "沉默的羔羊",
    "别管那些废话，这里是性手枪",
-   "野兽国"
+   "野兽国",
+   "怪形"
   ]
  },
  "finance_count": {},
- "design_index": 48,
+ "design_index": 49,
  "recent_music_styles": [
-  "Techno",
   "Afrobeats",
   "Heavy metal",
   "Baroque music",
@@ -742,10 +757,10 @@
   "Gamelan",
   "Trip hop",
   "Dubstep",
-  "Ska"
+  "Ska",
+  "Funk"
  ],
  "recent_instruments": [
-  "Theremin",
   "Bassoon",
   "Harpsichord",
   "Banjo",
@@ -774,7 +789,8 @@
   "Erhu",
   "Accordion",
   "Dizi",
-  "Viola"
+  "Viola",
+  "Timpani"
  ],
- "artwork_toggle": 47
+ "artwork_toggle": 48
 }

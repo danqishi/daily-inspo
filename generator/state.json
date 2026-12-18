@@ -47,7 +47,8 @@
    "https://www.youtube.com/watch?v=vOkxwslRoFM",
    "https://www.youtube.com/watch?v=F_xhhVEylI0",
    "https://www.youtube.com/watch?v=znDfsNytuRU",
-   "https://www.youtube.com/watch?v=DcQQ8SqTUhc"
+   "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
+   "https://www.youtube.com/watch?v=TZn-HJdn4ZQ"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -97,7 +98,8 @@
    "https://vimeo.com/1250077978",
    "https://vimeo.com/23200726",
    "https://vimeo.com/1253348279",
-   "https://www.digitaling.com/projects/239371.html"
+   "https://www.digitaling.com/projects/239371.html",
+   "https://vimeo.com/1179947837"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -171,7 +173,9 @@
    "https://www.uisdc.com/happywan",
    "https://cloud.baidu.com/article/12751500",
    "https://x.com/krienknight/status/2132304969135239575",
-   "https://www.csdn.net/detail/weixin_30558697/237699"
+   "https://www.csdn.net/detail/weixin_30558697/237699",
+   "https://doc.51easyai.com/getting-started/updatelog",
+   "https://arynews.tv/meta-rolls-out-muse-video-2-and-image-2-across-apps-and-api"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -206,7 +210,8 @@
    "假如热梗都变成出土文物",
    "我的英伦角色加载中",
    "人类对于奶酪的开发不足1%",
-   "你放心我根本没有被杨洋迷倒"
+   "你放心我根本没有被杨洋迷倒",
+   "东北冰浮"
   ],
   "hot_music": [
    "恋人",
@@ -279,7 +284,9 @@
    "古德寺的夏天没有蝉鸣",
    "戒断",
    "游京",
-   "幻恋"
+   "幻恋",
+   "甜甜的",
+   "Jumping Machine (跳楼机)"
   ],
   "artwork": [
    437326,
@@ -329,7 +336,8 @@
    459110,
    268621,
    437455,
-   283222
+   283222,
+   459083
   ],
   "novel": [
    "4916",
@@ -417,7 +425,9 @@
    "18186",
    "cp:2304607",
    "4577",
-   "jj:4965227"
+   "jj:4965227",
+   "52477",
+   "cp:229197"
   ],
   "novel_rejected": [
    "46670",
@@ -472,7 +482,8 @@
    "71956",
    "1281",
    "613",
-   "cp:1701837"
+   "cp:1701837",
+   "cp:342350"
   ],
   "film_directors": [
    "杜琪峰",
@@ -518,7 +529,8 @@
    "萨蒂亚吉特·雷伊",
    "阿彼察邦·韦拉斯哈古",
    "阿涅斯·瓦尔达",
-   "金知云"
+   "金知云",
+   "蔡明亮"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -564,7 +576,8 @@
    "The Godfather Waltz",
    "Scene d'Amour",
    "Thème de Camille",
-   "あの夏へ"
+   "あの夏へ",
+   "Journey to the Line"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -651,7 +664,9 @@
    "每天都在和我的男朋友战三观漱冰炭",
    "侵城",
    "丧野求生指南丧野漫游指南",
-   "娱乐圈娇气包"
+   "娱乐圈娇气包",
+   "破云2吞海",
+   "玫瑰之下"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -696,7 +711,8 @@
    "独行独坐，独倡独酬还独卧。",
    "If there be nothing new, but that which is\nHath been before, how are our brains beguiled,\nWhich, labouring for invention, bear amiss\nThe second burden of a former child!",
    "I am made and remade continually. Different people draw different words from me.",
-   "那窒息着我们的是甜蜜的未生即死的言语，"
+   "那窒息着我们的是甜蜜的未生即死的言语，",
+   "Before I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\nSomething there is that doesn't love a wall,\nThat wants it down."
   ],
   "posters": [
    "迷魂记",
@@ -723,13 +739,13 @@
    "沉默的羔羊",
    "别管那些废话，这里是性手枪",
    "野兽国",
-   "怪形"
+   "怪形",
+   "伦敦呼叫"
   ]
  },
  "finance_count": {},
- "design_index": 49,
+ "design_index": 50,
  "recent_music_styles": [
-  "Afrobeats",
   "Heavy metal",
   "Baroque music",
   "Lo-fi hip hop",
@@ -758,10 +774,10 @@
   "Trip hop",
   "Dubstep",
   "Ska",
-  "Funk"
+  "Funk",
+  "Jersey club"
  ],
  "recent_instruments": [
-  "Bassoon",
   "Harpsichord",
   "Banjo",
   "Ukulele",
@@ -790,7 +806,8 @@
   "Accordion",
   "Dizi",
   "Viola",
-  "Timpani"
+  "Timpani",
+  "Harp"
  ],
- "artwork_toggle": 48
+ "artwork_toggle": 49
 }

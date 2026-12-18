@@ -1,0 +1,59 @@
+01:58:09 生成 2026-12-18（周五），AI：deepseek/deepseek-flash
+01:58:09 🤖 AI 创意视频
+01:58:09   搜索 #1：AI 短片 创意 脑洞 可灵 即梦 海螺 生成
+01:58:10   搜索 #2：AI generated short film creative Sora Veo Kling
+01:58:13   失效，跳过：https://www.youtube.com/watch?v=1EdTA0PZn98
+01:58:21   完成，1 条
+01:58:24 ✨ 创意视频
+01:58:25   Vimeo Staff Picks：8 条未推过
+01:58:26   搜索 #3：视觉 美术 构图 色彩 创意短片
+01:58:27   搜索 #4：visually striking short film art direction
+01:58:53   完成，1 条
+01:58:56 🛠 AI 视频和图片制作资讯
+01:58:56   搜索 #5：可灵 即梦 海螺 Vidu AI视频 新功能 更新
+01:58:59   搜索 #6：Runway Veo Sora Kling AI video new feature update
+01:59:00   搜索 #7：Midjourney 即梦 GPT 图像 Nano Banana Flux 新功能 更新
+01:59:08   完成，2 条
+01:59:11 🔥 抖音热梗
+01:59:13   热榜 douyin：49 条
+01:59:13   搜索 #8：抖音 最近爆火的梗 是什么梗 出处
+01:59:13   搜索 #9：抖音 新梗 爆火
+01:59:42   搜索 #10：东北冰浮 是什么梗 出处
+01:59:46   搜索 #11：抖音 东北冰浮
+01:59:50   完成，1 条
+01:59:53 🎵 抖音热门音乐
+01:59:54   网易云网络热歌榜：10 首
+01:59:55   网易云飙升榜：100 首
+01:59:55   搜索 #12：抖音 热歌 本周 热门 BGM
+02:00:10   完成，2 条
+02:00:13 🎨 设计风格
+02:00:28   搜索 #13：Risograph print print examples
+02:00:31   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+02:00:42   配图：检查 4 张，不合格 0 张，留下 4 张
+02:01:00   完成，2 条
+02:01:03 🎼 音乐风格和乐器
+02:01:24   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+02:01:28   配图：检查 1 张，不合格 1 张，留下 0 张
+02:01:28   完成，2 条
+02:01:31 🖼 摄影和画作
+02:01:31   搜索 #14：Burgomaster Jan van Duren (1613–1687) Gerard ter Borch the Younger ca. 1666–67 Met museum
+02:01:45   完成，1 条
+02:01:48 🎬 导演、电影和配乐
+02:02:24   电影没核实到：What Time Is It There? / Tsai Ming-liang
+02:02:57   电影没核实到：Little Cheung / Fruit Chan
+02:03:16   电影没核实到：The Terrorizers / Edward Yang
+02:03:16   第 1 次失败：RuntimeError: 今天的导演、电影和配乐都没核实成功：《你那边几点》(What Time Is It There?) 在维基百科上没查到、或导演对不上，换一位导演和电影；《细路祥》(Little Cheung) 在维基百科上没查到、或导演对不上，换一位导演和电影；《恐怖分子》(The Terrorizers) 在维基百科上没查到、或导演对不上，换一位导演和电影
+02:04:02   完成，3 条
+02:04:05 ✒️ 每日一句
+02:04:24   搜索 #15："Before I built a wall I'd ask to know
+What I was walling in or walling out,
+And to whom I was like to give offence.
+Something there is that doesn't love a wall,
+That wants it down." 罗伯特·弗罗斯特
+02:04:27   完成，1 条
+02:04:30 📚 双男主小说
+02:04:33   扫文：标签「强受」找到 6 本候选
+02:04:48   《贵族男校》扫文评分只有 5.68，跳过
+02:04:57   完成，2 条
+02:05:00 完成：ok，用了 15 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-18.json
+

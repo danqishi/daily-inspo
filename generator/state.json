@@ -48,7 +48,8 @@
    "https://www.youtube.com/watch?v=F_xhhVEylI0",
    "https://www.youtube.com/watch?v=znDfsNytuRU",
    "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
-   "https://www.youtube.com/watch?v=TZn-HJdn4ZQ"
+   "https://www.youtube.com/watch?v=TZn-HJdn4ZQ",
+   "https://www.youtube.com/watch?v=0xQ_IGUtTyM"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -99,7 +100,8 @@
    "https://vimeo.com/23200726",
    "https://vimeo.com/1253348279",
    "https://www.digitaling.com/projects/239371.html",
-   "https://vimeo.com/1179947837"
+   "https://vimeo.com/1179947837",
+   "https://vimeo.com/1231490967"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -337,7 +339,8 @@
    268621,
    437455,
    283222,
-   459083
+   459083,
+   262612
   ],
   "novel": [
    "4916",
@@ -427,7 +430,9 @@
    "4577",
    "jj:4965227",
    "52477",
-   "cp:229197"
+   "cp:229197",
+   "43113",
+   "cp:2094440"
   ],
   "novel_rejected": [
    "46670",
@@ -483,7 +488,8 @@
    "1281",
    "613",
    "cp:1701837",
-   "cp:342350"
+   "cp:342350",
+   "cp:1518857"
   ],
   "film_directors": [
    "杜琪峰",
@@ -530,7 +536,8 @@
    "阿彼察邦·韦拉斯哈古",
    "阿涅斯·瓦尔达",
    "金知云",
-   "蔡明亮"
+   "蔡明亮",
+   "萨米拉·玛克玛尔巴夫"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -577,7 +584,8 @@
    "Scene d'Amour",
    "Thème de Camille",
    "あの夏へ",
-   "Journey to the Line"
+   "Journey to the Line",
+   "Overture"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -666,7 +674,9 @@
    "丧野求生指南丧野漫游指南",
    "娱乐圈娇气包",
    "破云2吞海",
-   "玫瑰之下"
+   "玫瑰之下",
+   "天宝伏妖录谁还不是王子了咋地",
+   "不听话"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -712,7 +722,8 @@
    "If there be nothing new, but that which is\nHath been before, how are our brains beguiled,\nWhich, labouring for invention, bear amiss\nThe second burden of a former child!",
    "I am made and remade continually. Different people draw different words from me.",
    "那窒息着我们的是甜蜜的未生即死的言语，",
-   "Before I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\nSomething there is that doesn't love a wall,\nThat wants it down."
+   "Before I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\nSomething there is that doesn't love a wall,\nThat wants it down.",
+   "هر کجا هستم، باشم، آسمان مال من است."
   ],
   "posters": [
    "迷魂记",
@@ -740,13 +751,13 @@
    "别管那些废话，这里是性手枪",
    "野兽国",
    "怪形",
-   "伦敦呼叫"
+   "伦敦呼叫",
+   "阿基拉"
   ]
  },
  "finance_count": {},
- "design_index": 50,
+ "design_index": 51,
  "recent_music_styles": [
-  "Heavy metal",
   "Baroque music",
   "Lo-fi hip hop",
   "K-pop",
@@ -775,10 +786,10 @@
   "Dubstep",
   "Ska",
   "Funk",
-  "Jersey club"
+  "Jersey club",
+  "Blues"
  ],
  "recent_instruments": [
-  "Harpsichord",
   "Banjo",
   "Ukulele",
   "Bongo drums",
@@ -807,7 +818,8 @@
   "Dizi",
   "Viola",
   "Timpani",
-  "Harp"
+  "Harp",
+  "Electric guitar"
  ],
- "artwork_toggle": 49
+ "artwork_toggle": 50
 }

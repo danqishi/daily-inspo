@@ -1,0 +1,37 @@
+01:43:03 生成 2026-12-20（周日），AI：deepseek/deepseek-flash
+01:43:03 🤖 AI 创意视频
+01:43:03   搜索 #1：AI 生成视频 爆款 创意 运镜 特效
+01:43:04   搜索 #2：AI music video creative generated
+01:43:16   完成，1 条
+01:43:19 ✨ 创意视频
+01:43:19   Vimeo Staff Picks：7 条未推过
+01:43:21   搜索 #3：剪辑 节奏 蒙太奇 创意短片
+01:43:21   搜索 #4：editing montage match cut short film
+01:43:22   失效，跳过：https://vimeo.com/68963202
+01:43:35   完成，1 条
+01:43:38 🎨 设计风格
+01:43:47   搜索 #5：Halftone graphic design examples
+01:43:50   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+01:43:53   图片下载失败 https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=401429657359：cannot identify image file <_io.BytesIO object at 0x7f7782d56390>
+01:43:56   图片下载失败 https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=946784868263839&ge：cannot identify image file <_io.BytesIO object at 0x7f77830c8900>
+01:43:58   配图：检查 3 张，不合格 0 张，留下 3 张
+01:44:20   完成，2 条
+01:44:23 🎼 音乐风格和乐器
+01:44:32   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+01:44:34   配图：检查 1 张，不合格 0 张，留下 1 张
+01:44:34   完成，2 条
+01:44:37 🖼 摄影和画作
+01:44:43   搜索 #6：Cottage Children (The Wood Gatherers) Thomas Gainsborough 1787 Met museum
+01:44:55   完成，1 条
+01:44:58 🎬 导演、电影和配乐
+01:45:22   完成，3 条
+01:45:25 ✒️ 每日一句
+01:45:34   搜索 #7："洞房昨夜停红烛，待晓堂前拜舅姑。
+妆罢低声问夫婿，画眉深浅入时无？" 朱庆馀
+01:45:35   完成，1 条
+01:45:38 📚 双男主小说
+01:45:40   扫文：标签「美人攻」找到 3 本候选
+01:45:50   《糊咖下岗再就业》扫文评分只有 6.28，跳过
+01:45:58   完成，2 条
+01:46:01 完成：ok，用了 7 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-20.json
+

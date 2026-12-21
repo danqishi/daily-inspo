@@ -1,0 +1,54 @@
+01:52:20 生成 2026-12-21（周一），AI：deepseek/deepseek-flash
+01:52:20 🤖 AI 创意视频
+01:52:20   搜索 #1：AI 动画短片 画风 惊艳
+01:52:21   搜索 #2：AI generated short film creative Sora Veo Kling
+01:52:22   失效，跳过：https://www.youtube.com/watch?v=yDz_HyIdE4E
+01:52:29   完成，1 条
+01:52:32 ✨ 创意视频
+01:52:32   Vimeo Staff Picks：7 条未推过
+01:52:33   搜索 #3：声音设计 声画 创意短片
+01:52:33   搜索 #4：sound design driven short film
+01:52:45   完成，1 条
+01:52:48 🛠 AI 视频和图片制作资讯
+01:52:48   搜索 #5：AI 视频 省积分 技巧 免费额度
+01:52:52   搜索 #6：可灵 即梦 海螺 Vidu AI视频 新功能 更新
+01:52:55   搜索 #7：Midjourney 即梦 GPT 图像 Nano Banana Flux 新功能 更新
+01:53:16   完成，2 条
+01:53:19 🔥 抖音热梗
+01:53:21   热榜 douyin：49 条
+01:53:21   搜索 #8：抖音 最近爆火的梗 是什么梗 出处
+01:53:21   搜索 #9：抖音 新梗 爆火
+01:53:29   搜索 #10：街拍改签梗 是什么梗 出处
+01:53:30   搜索 #11：抖音 街拍改签梗
+01:53:38   完成，1 条
+01:53:41 🎵 抖音热门音乐
+01:53:42   网易云网络热歌榜：10 首
+01:53:43   网易云飙升榜：100 首
+01:53:43   搜索 #12：抖音 热歌 本周 热门 BGM
+01:53:59   《伞》在资料里找不到，可能是编的，跳过
+01:53:59   完成，1 条
+01:54:02 🎨 设计风格
+01:54:19   搜索 #13：Dark academia aesthetic examples
+01:54:21   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+01:54:29   配图：检查 4 张，不合格 0 张，留下 4 张
+01:54:57   完成，2 条
+01:55:00 🎼 音乐风格和乐器
+01:55:19   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+01:55:19   配图：检查 0 张，不合格 0 张，留下 0 张
+01:55:19   完成，2 条
+01:55:22 🖼 摄影和画作
+01:55:22   搜索 #14：Black Cañon, From Camp 8, Looking Above Timothy H. O'Sullivan 1871 Met museum
+01:55:39   完成，1 条
+01:55:42 🎬 导演、电影和配乐
+01:55:57   完成，3 条
+01:56:00 ✒️ 每日一句
+01:56:06   搜索 #15："When most I wink, then do mine eyes best see,
+For all the day they view things unrespected;
+But when I sleep, in dreams they look on thee,
+And, darkly bright, are bright in dark directed." 威廉·莎士比亚
+01:56:08   完成，1 条
+01:56:11 📚 双男主小说
+01:56:15   扫文：标签「美人攻」找到 14 本候选
+01:56:35   完成，2 条
+01:56:38 完成：ok，用了 15 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-21.json
+

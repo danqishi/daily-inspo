@@ -50,7 +50,8 @@
    "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
    "https://www.youtube.com/watch?v=TZn-HJdn4ZQ",
    "https://www.youtube.com/watch?v=0xQ_IGUtTyM",
-   "https://www.youtube.com/watch?v=isLS6Glre9U"
+   "https://www.youtube.com/watch?v=isLS6Glre9U",
+   "https://www.youtube.com/watch?v=1GblWIE-bRA"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -103,7 +104,8 @@
    "https://www.digitaling.com/projects/239371.html",
    "https://vimeo.com/1179947837",
    "https://vimeo.com/1231490967",
-   "https://vimeo.com/180616028"
+   "https://vimeo.com/180616028",
+   "http://amp.nowness.com/story/can-you-hear-this-father-dungeness"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -179,7 +181,9 @@
    "https://x.com/krienknight/status/2132304969135239575",
    "https://www.csdn.net/detail/weixin_30558697/237699",
    "https://doc.51easyai.com/getting-started/updatelog",
-   "https://arynews.tv/meta-rolls-out-muse-video-2-and-image-2-across-apps-and-api"
+   "https://arynews.tv/meta-rolls-out-muse-video-2-and-image-2-across-apps-and-api",
+   "https://www.csdn.net/detail/weixin_29083649/245937",
+   "https://www.csdn.net/detail/weixin_28235513/287621"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -215,7 +219,8 @@
    "我的英伦角色加载中",
    "人类对于奶酪的开发不足1%",
    "你放心我根本没有被杨洋迷倒",
-   "东北冰浮"
+   "东北冰浮",
+   "街拍改签梗"
   ],
   "hot_music": [
    "恋人",
@@ -290,7 +295,8 @@
    "游京",
    "幻恋",
    "甜甜的",
-   "Jumping Machine (跳楼机)"
+   "Jumping Machine (跳楼机)",
+   "失控"
   ],
   "artwork": [
    437326,
@@ -343,7 +349,8 @@
    283222,
    459083,
    262612,
-   436440
+   436440,
+   264711
   ],
   "novel": [
    "4916",
@@ -437,7 +444,9 @@
    "43113",
    "cp:2094440",
    "14914",
-   "cp:1198018"
+   "cp:1198018",
+   "523",
+   "jj:4653112"
   ],
   "novel_rejected": [
    "46670",
@@ -544,7 +553,8 @@
    "金知云",
    "蔡明亮",
    "萨米拉·玛克玛尔巴夫",
-   "埃曼诺·奥尔米"
+   "埃曼诺·奥尔米",
+   "埃斯基尔·沃格特"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -593,7 +603,8 @@
    "あの夏へ",
    "Journey to the Line",
    "Overture",
-   "Cockeye's Song"
+   "Cockeye's Song",
+   "Elegy for Dunkirk"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -686,7 +697,9 @@
    "天宝伏妖录谁还不是王子了咋地",
    "不听话",
    "没有来生",
-   "爱野"
+   "爱野",
+   "浮光",
+   "江湖那么大"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -734,7 +747,8 @@
    "那窒息着我们的是甜蜜的未生即死的言语，",
    "Before I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\nSomething there is that doesn't love a wall,\nThat wants it down.",
    "هر کجا هستم، باشم، آسمان مال من است.",
-   "洞房昨夜停红烛，待晓堂前拜舅姑。\n妆罢低声问夫婿，画眉深浅入时无？"
+   "洞房昨夜停红烛，待晓堂前拜舅姑。\n妆罢低声问夫婿，画眉深浅入时无？",
+   "When most I wink, then do mine eyes best see,\nFor all the day they view things unrespected;\nBut when I sleep, in dreams they look on thee,\nAnd, darkly bright, are bright in dark directed."
   ],
   "posters": [
    "迷魂记",
@@ -764,13 +778,13 @@
    "怪形",
    "伦敦呼叫",
    "阿基拉",
-   "惊魂记"
+   "惊魂记",
+   "更近"
   ]
  },
  "finance_count": {},
- "design_index": 52,
+ "design_index": 53,
  "recent_music_styles": [
-  "Lo-fi hip hop",
   "K-pop",
   "Romantic era classical",
   "City pop",
@@ -799,10 +813,10 @@
   "Funk",
   "Jersey club",
   "Blues",
-  "Gospel"
+  "Gospel",
+  "Trap"
  ],
  "recent_instruments": [
-  "Ukulele",
   "Bongo drums",
   "Kalimba",
   "Trumpet",
@@ -831,7 +845,8 @@
   "Timpani",
   "Harp",
   "Electric guitar",
-  "Violin"
+  "Violin",
+  "Steelpan"
  ],
- "artwork_toggle": 51
+ "artwork_toggle": 52
 }

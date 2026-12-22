@@ -51,7 +51,8 @@
    "https://www.youtube.com/watch?v=TZn-HJdn4ZQ",
    "https://www.youtube.com/watch?v=0xQ_IGUtTyM",
    "https://www.youtube.com/watch?v=isLS6Glre9U",
-   "https://www.youtube.com/watch?v=1GblWIE-bRA"
+   "https://www.youtube.com/watch?v=1GblWIE-bRA",
+   "https://www.youtube.com/watch?v=bC7AC2F89PY"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -105,7 +106,8 @@
    "https://vimeo.com/1179947837",
    "https://vimeo.com/1231490967",
    "https://vimeo.com/180616028",
-   "http://amp.nowness.com/story/can-you-hear-this-father-dungeness"
+   "http://amp.nowness.com/story/can-you-hear-this-father-dungeness",
+   "https://www.digitaling.com/projects/218021.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -183,7 +185,8 @@
    "https://doc.51easyai.com/getting-started/updatelog",
    "https://arynews.tv/meta-rolls-out-muse-video-2-and-image-2-across-apps-and-api",
    "https://www.csdn.net/detail/weixin_29083649/245937",
-   "https://www.csdn.net/detail/weixin_28235513/287621"
+   "https://www.csdn.net/detail/weixin_28235513/287621",
+   "https://tavily.com/knowledge/company/ocHUFCSPoQgW"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -220,7 +223,8 @@
    "人类对于奶酪的开发不足1%",
    "你放心我根本没有被杨洋迷倒",
    "东北冰浮",
-   "街拍改签梗"
+   "街拍改签梗",
+   "全民进入大回忆时代"
   ],
   "hot_music": [
    "恋人",
@@ -296,7 +300,9 @@
    "幻恋",
    "甜甜的",
    "Jumping Machine (跳楼机)",
-   "失控"
+   "失控",
+   "白日梦醒",
+   "背着风流泪"
   ],
   "artwork": [
    437326,
@@ -350,7 +356,8 @@
    459083,
    262612,
    436440,
-   264711
+   264711,
+   436532
   ],
   "novel": [
    "4916",
@@ -446,7 +453,9 @@
    "14914",
    "cp:1198018",
    "523",
-   "jj:4653112"
+   "jj:4653112",
+   "77042",
+   "cp:1247646"
   ],
   "novel_rejected": [
    "46670",
@@ -504,7 +513,8 @@
    "cp:1701837",
    "cp:342350",
    "cp:1518857",
-   "cp:407996"
+   "cp:407996",
+   "285"
   ],
   "film_directors": [
    "杜琪峰",
@@ -554,7 +564,8 @@
    "蔡明亮",
    "萨米拉·玛克玛尔巴夫",
    "埃曼诺·奥尔米",
-   "埃斯基尔·沃格特"
+   "埃斯基尔·沃格特",
+   "琪拉·穆拉托娃"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -604,7 +615,8 @@
    "Journey to the Line",
    "Overture",
    "Cockeye's Song",
-   "Elegy for Dunkirk"
+   "Elegy for Dunkirk",
+   "Truman Sleeps"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -699,7 +711,9 @@
    "没有来生",
    "爱野",
    "浮光",
-   "江湖那么大"
+   "江湖那么大",
+   "本能游戏",
+   "凶祟"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -748,7 +762,8 @@
    "Before I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\nSomething there is that doesn't love a wall,\nThat wants it down.",
    "هر کجا هستم، باشم، آسمان مال من است.",
    "洞房昨夜停红烛，待晓堂前拜舅姑。\n妆罢低声问夫婿，画眉深浅入时无？",
-   "When most I wink, then do mine eyes best see,\nFor all the day they view things unrespected;\nBut when I sleep, in dreams they look on thee,\nAnd, darkly bright, are bright in dark directed."
+   "When most I wink, then do mine eyes best see,\nFor all the day they view things unrespected;\nBut when I sleep, in dreams they look on thee,\nAnd, darkly bright, are bright in dark directed.",
+   "娘以指叩门扉曰：“儿寒乎？欲食乎？”"
   ],
   "posters": [
    "迷魂记",
@@ -779,13 +794,13 @@
    "伦敦呼叫",
    "阿基拉",
    "惊魂记",
-   "更近"
+   "更近",
+   "出埃及记"
   ]
  },
  "finance_count": {},
- "design_index": 53,
+ "design_index": 54,
  "recent_music_styles": [
-  "K-pop",
   "Romantic era classical",
   "City pop",
   "Math rock",
@@ -814,10 +829,10 @@
   "Jersey club",
   "Blues",
   "Gospel",
-  "Trap"
+  "Trap",
+  "Bossa nova"
  ],
  "recent_instruments": [
-  "Bongo drums",
   "Kalimba",
   "Trumpet",
   "Acoustic guitar",
@@ -846,7 +861,8 @@
   "Harp",
   "Electric guitar",
   "Violin",
-  "Steelpan"
+  "Steelpan",
+  "Tuba"
  ],
- "artwork_toggle": 52
+ "artwork_toggle": 53
 }

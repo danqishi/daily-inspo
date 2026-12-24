@@ -53,7 +53,8 @@
    "https://www.youtube.com/watch?v=isLS6Glre9U",
    "https://www.youtube.com/watch?v=1GblWIE-bRA",
    "https://www.youtube.com/watch?v=bC7AC2F89PY",
-   "https://www.youtube.com/watch?v=ahPSm8CQaMs"
+   "https://www.youtube.com/watch?v=ahPSm8CQaMs",
+   "https://www.youtube.com/watch?v=jJ75Eq8h9y8"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -109,7 +110,8 @@
    "https://vimeo.com/180616028",
    "http://amp.nowness.com/story/can-you-hear-this-father-dungeness",
    "https://www.digitaling.com/projects/218021.html",
-   "https://vimeo.com/1254212411"
+   "https://vimeo.com/1254212411",
+   "https://www.digitaling.com/projects/382402.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -190,7 +192,9 @@
    "https://www.csdn.net/detail/weixin_28235513/287621",
    "https://tavily.com/knowledge/company/ocHUFCSPoQgW",
    "https://runway.com/changelog",
-   "https://www.artificialintelligencefutures.com/best-ai-image-generators.htm"
+   "https://www.artificialintelligencefutures.com/best-ai-image-generators.htm",
+   "https://www.jxxy.net/ai/articles/rss-runway-how-to-use-seedance-2-6-4k-30s-video-timed-beats-prompts-reference-roles-edit-extend-flash-tier-2026-12-17",
+   "https://bigolab.com/zh-hk/guides/29491-midjourney-concept-to-nano-banana-3-svg-layering-r23"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -229,7 +233,8 @@
    "东北冰浮",
    "街拍改签梗",
    "全民进入大回忆时代",
-   "一条小团团版葬爱家族"
+   "一条小团团版葬爱家族",
+   "夯爆了"
   ],
   "hot_music": [
    "恋人",
@@ -308,7 +313,8 @@
    "失控",
    "白日梦醒",
    "背着风流泪",
-   "我恨明月不照我"
+   "我恨明月不照我",
+   "东方"
   ],
   "artwork": [
    437326,
@@ -364,7 +370,8 @@
    436440,
    264711,
    436532,
-   282046
+   282046,
+   50897
   ],
   "novel": [
    "4916",
@@ -464,7 +471,9 @@
    "77042",
    "cp:1247646",
    "50664",
-   "jj:8354835"
+   "jj:8354835",
+   "52575",
+   "cp:139555"
   ],
   "novel_rejected": [
    "46670",
@@ -524,7 +533,8 @@
    "cp:1518857",
    "cp:407996",
    "285",
-   "jj:4098691"
+   "jj:4098691",
+   "cp:1096042"
   ],
   "film_directors": [
    "杜琪峰",
@@ -576,7 +586,8 @@
    "埃曼诺·奥尔米",
    "埃斯基尔·沃格特",
    "琪拉·穆拉托娃",
-   "西罗·格拉"
+   "西罗·格拉",
+   "彼得·斯特里克兰"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -628,7 +639,8 @@
    "Cockeye's Song",
    "Elegy for Dunkirk",
    "Truman Sleeps",
-   "Big My Secret"
+   "Big My Secret",
+   "Where Is Armo?"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -727,7 +739,9 @@
    "本能游戏",
    "凶祟",
    "阿尔伯特来自地球",
-   "病弱雄虫徒手碎钢甲"
+   "病弱雄虫徒手碎钢甲",
+   "爱神眨眨眼",
+   "你罩我吧"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -778,7 +792,8 @@
    "洞房昨夜停红烛，待晓堂前拜舅姑。\n妆罢低声问夫婿，画眉深浅入时无？",
    "When most I wink, then do mine eyes best see,\nFor all the day they view things unrespected;\nBut when I sleep, in dreams they look on thee,\nAnd, darkly bright, are bright in dark directed.",
    "娘以指叩门扉曰：“儿寒乎？欲食乎？”",
-   "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla."
+   "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
+   "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。"
   ],
   "posters": [
    "迷魂记",
@@ -811,13 +826,13 @@
    "惊魂记",
    "更近",
    "出埃及记",
-   "侏罗纪公园"
+   "侏罗纪公园",
+   "诺斯费拉图"
   ]
  },
  "finance_count": {},
- "design_index": 55,
+ "design_index": 56,
  "recent_music_styles": [
-  "City pop",
   "Math rock",
   "Boom bap hip hop",
   "Chinese-style pop (Zhongguofeng)",
@@ -846,10 +861,10 @@
   "Gospel",
   "Trap",
   "Bossa nova",
-  "Swing jazz"
+  "Swing jazz",
+  "Flamenco"
  ],
  "recent_instruments": [
-  "Trumpet",
   "Acoustic guitar",
   "Roland TR-808",
   "Bagpipes",
@@ -878,7 +893,8 @@
   "Violin",
   "Steelpan",
   "Tuba",
-  "Ukulele"
+  "Ukulele",
+  "Bianzhong bells"
  ],
- "artwork_toggle": 54
+ "artwork_toggle": 55
 }

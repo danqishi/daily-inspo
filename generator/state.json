@@ -54,7 +54,8 @@
    "https://www.youtube.com/watch?v=1GblWIE-bRA",
    "https://www.youtube.com/watch?v=bC7AC2F89PY",
    "https://www.youtube.com/watch?v=ahPSm8CQaMs",
-   "https://www.youtube.com/watch?v=jJ75Eq8h9y8"
+   "https://www.youtube.com/watch?v=jJ75Eq8h9y8",
+   "https://www.youtube.com/watch?v=AtyajxQmxFU"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -111,7 +112,8 @@
    "http://amp.nowness.com/story/can-you-hear-this-father-dungeness",
    "https://www.digitaling.com/projects/218021.html",
    "https://vimeo.com/1254212411",
-   "https://www.digitaling.com/projects/382402.html"
+   "https://www.digitaling.com/projects/382402.html",
+   "https://vimeo.com/1234009463"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -194,7 +196,9 @@
    "https://runway.com/changelog",
    "https://www.artificialintelligencefutures.com/best-ai-image-generators.htm",
    "https://www.jxxy.net/ai/articles/rss-runway-how-to-use-seedance-2-6-4k-30s-video-timed-beats-prompts-reference-roles-edit-extend-flash-tier-2026-12-17",
-   "https://bigolab.com/zh-hk/guides/29491-midjourney-concept-to-nano-banana-3-svg-layering-r23"
+   "https://bigolab.com/zh-hk/guides/29491-midjourney-concept-to-nano-banana-3-svg-layering-r23",
+   "https://www.bbshuaxia.cn/shouji/202612/16406.html",
+   "https://bigolab.com/guides/34689-indie-product-launch-video-jimeng-kling4-r24"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -234,7 +238,8 @@
    "街拍改签梗",
    "全民进入大回忆时代",
    "一条小团团版葬爱家族",
-   "夯爆了"
+   "夯爆了",
+   "No.9卡点舞挑战"
   ],
   "hot_music": [
    "恋人",
@@ -314,7 +319,8 @@
    "白日梦醒",
    "背着风流泪",
    "我恨明月不照我",
-   "东方"
+   "东方",
+   "请你抱着我抱着我"
   ],
   "artwork": [
    437326,
@@ -371,7 +377,8 @@
    264711,
    436532,
    282046,
-   50897
+   50897,
+   271890
   ],
   "novel": [
    "4916",
@@ -473,7 +480,9 @@
    "50664",
    "jj:8354835",
    "52575",
-   "cp:139555"
+   "cp:139555",
+   "71625",
+   "jj:7403225"
   ],
   "novel_rejected": [
    "46670",
@@ -534,7 +543,8 @@
    "cp:407996",
    "285",
    "jj:4098691",
-   "cp:1096042"
+   "cp:1096042",
+   "jj:8798955"
   ],
   "film_directors": [
    "杜琪峰",
@@ -587,7 +597,8 @@
    "埃斯基尔·沃格特",
    "琪拉·穆拉托娃",
    "西罗·格拉",
-   "彼得·斯特里克兰"
+   "彼得·斯特里克兰",
+   "霍尔·哈特利"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -640,7 +651,8 @@
    "Elegy for Dunkirk",
    "Truman Sleeps",
    "Big My Secret",
-   "Where Is Armo?"
+   "Where Is Armo?",
+   "Cavatina"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -741,7 +753,9 @@
    "阿尔伯特来自地球",
    "病弱雄虫徒手碎钢甲",
    "爱神眨眨眼",
-   "你罩我吧"
+   "你罩我吧",
+   "统一日",
+   "猫想报仇真难"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -793,7 +807,8 @@
    "When most I wink, then do mine eyes best see,\nFor all the day they view things unrespected;\nBut when I sleep, in dreams they look on thee,\nAnd, darkly bright, are bright in dark directed.",
    "娘以指叩门扉曰：“儿寒乎？欲食乎？”",
    "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
-   "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。"
+   "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。",
+   "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire."
   ],
   "posters": [
    "迷魂记",
@@ -827,13 +842,13 @@
    "更近",
    "出埃及记",
    "侏罗纪公园",
-   "诺斯费拉图"
+   "诺斯费拉图",
+   "《左轮手枪》"
   ]
  },
  "finance_count": {},
- "design_index": 56,
+ "design_index": 57,
  "recent_music_styles": [
-  "Math rock",
   "Boom bap hip hop",
   "Chinese-style pop (Zhongguofeng)",
   "Amapiano",
@@ -862,10 +877,10 @@
   "Trap",
   "Bossa nova",
   "Swing jazz",
-  "Flamenco"
+  "Flamenco",
+  "Bebop"
  ],
  "recent_instruments": [
-  "Acoustic guitar",
   "Roland TR-808",
   "Bagpipes",
   "Conga",
@@ -894,7 +909,8 @@
   "Steelpan",
   "Tuba",
   "Ukulele",
-  "Bianzhong bells"
+  "Bianzhong bells",
+  "Didgeridoo"
  ],
- "artwork_toggle": 55
+ "artwork_toggle": 56
 }

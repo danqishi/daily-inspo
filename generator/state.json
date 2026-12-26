@@ -55,7 +55,8 @@
    "https://www.youtube.com/watch?v=bC7AC2F89PY",
    "https://www.youtube.com/watch?v=ahPSm8CQaMs",
    "https://www.youtube.com/watch?v=jJ75Eq8h9y8",
-   "https://www.youtube.com/watch?v=AtyajxQmxFU"
+   "https://www.youtube.com/watch?v=AtyajxQmxFU",
+   "https://www.youtube.com/watch?v=a-96CfHecNQ"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -113,7 +114,8 @@
    "https://www.digitaling.com/projects/218021.html",
    "https://vimeo.com/1254212411",
    "https://www.digitaling.com/projects/382402.html",
-   "https://vimeo.com/1234009463"
+   "https://vimeo.com/1234009463",
+   "https://vimeo.com/1256892216"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -378,7 +380,8 @@
    436532,
    282046,
    50897,
-   271890
+   271890,
+   437344
   ],
   "novel": [
    "4916",
@@ -482,7 +485,9 @@
    "52575",
    "cp:139555",
    "71625",
-   "jj:7403225"
+   "jj:7403225",
+   "1541",
+   "cp:2205609"
   ],
   "novel_rejected": [
    "46670",
@@ -544,7 +549,9 @@
    "285",
    "jj:4098691",
    "cp:1096042",
-   "jj:8798955"
+   "jj:8798955",
+   "1537",
+   "cp:1895126"
   ],
   "film_directors": [
    "杜琪峰",
@@ -598,7 +605,8 @@
    "琪拉·穆拉托娃",
    "西罗·格拉",
    "彼得·斯特里克兰",
-   "霍尔·哈特利"
+   "霍尔·哈特利",
+   "维尔纳·赫尔佐格"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -652,7 +660,8 @@
    "Truman Sleeps",
    "Big My Secret",
    "Where Is Armo?",
-   "Cavatina"
+   "Cavatina",
+   "The Ludlows"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -755,7 +764,9 @@
    "爱神眨眨眼",
    "你罩我吧",
    "统一日",
-   "猫想报仇真难"
+   "猫想报仇真难",
+   "tempotango",
+   "初恋大件事"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -808,7 +819,8 @@
    "娘以指叩门扉曰：“儿寒乎？欲食乎？”",
    "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
    "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。",
-   "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire."
+   "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire.",
+   "Wer spricht von Siegen? Überstehn ist alles."
   ],
   "posters": [
    "迷魂记",
@@ -843,13 +855,13 @@
    "出埃及记",
    "侏罗纪公园",
    "诺斯费拉图",
-   "《左轮手枪》"
+   "《左轮手枪》",
+   "悲伤的贝拉多娜"
   ]
  },
  "finance_count": {},
- "design_index": 57,
+ "design_index": 58,
  "recent_music_styles": [
-  "Boom bap hip hop",
   "Chinese-style pop (Zhongguofeng)",
   "Amapiano",
   "Classic rock",
@@ -878,10 +890,10 @@
   "Bossa nova",
   "Swing jazz",
   "Flamenco",
-  "Bebop"
+  "Bebop",
+  "Reggae"
  ],
  "recent_instruments": [
-  "Roland TR-808",
   "Bagpipes",
   "Conga",
   "Xiao flute",
@@ -910,7 +922,8 @@
   "Tuba",
   "Ukulele",
   "Bianzhong bells",
-  "Didgeridoo"
+  "Didgeridoo",
+  "Trombone"
  ],
- "artwork_toggle": 56
+ "artwork_toggle": 57
 }

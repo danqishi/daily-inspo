@@ -56,7 +56,8 @@
    "https://www.youtube.com/watch?v=ahPSm8CQaMs",
    "https://www.youtube.com/watch?v=jJ75Eq8h9y8",
    "https://www.youtube.com/watch?v=AtyajxQmxFU",
-   "https://www.youtube.com/watch?v=a-96CfHecNQ"
+   "https://www.youtube.com/watch?v=a-96CfHecNQ",
+   "https://www.youtube.com/watch?v=p3Hg_ugUmAE"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -115,7 +116,8 @@
    "https://vimeo.com/1254212411",
    "https://www.digitaling.com/projects/382402.html",
    "https://vimeo.com/1234009463",
-   "https://vimeo.com/1256892216"
+   "https://vimeo.com/1256892216",
+   "https://www.digitaling.com/projects/381443.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -381,7 +383,8 @@
    282046,
    50897,
    271890,
-   437344
+   437344,
+   282163
   ],
   "novel": [
    "4916",
@@ -487,7 +490,9 @@
    "71625",
    "jj:7403225",
    "1541",
-   "cp:2205609"
+   "cp:2205609",
+   "7819",
+   "jj:2434072"
   ],
   "novel_rejected": [
    "46670",
@@ -606,7 +611,8 @@
    "西罗·格拉",
    "彼得·斯特里克兰",
    "霍尔·哈特利",
-   "维尔纳·赫尔佐格"
+   "维尔纳·赫尔佐格",
+   "李睿珺"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -661,7 +667,8 @@
    "Big My Secret",
    "Where Is Armo?",
    "Cavatina",
-   "The Ludlows"
+   "The Ludlows",
+   "Rain (I Want a Simple Life)"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -766,7 +773,9 @@
    "统一日",
    "猫想报仇真难",
    "tempotango",
-   "初恋大件事"
+   "初恋大件事",
+   "无人受伤",
+   "手撕系统后我穿回来了"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -820,7 +829,8 @@
    "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
    "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。",
    "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire.",
-   "Wer spricht von Siegen? Überstehn ist alles."
+   "Wer spricht von Siegen? Überstehn ist alles.",
+   "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。"
   ],
   "posters": [
    "迷魂记",
@@ -856,13 +866,13 @@
    "侏罗纪公园",
    "诺斯费拉图",
    "《左轮手枪》",
-   "悲伤的贝拉多娜"
+   "悲伤的贝拉多娜",
+   "闪灵"
   ]
  },
  "finance_count": {},
- "design_index": 58,
+ "design_index": 59,
  "recent_music_styles": [
-  "Chinese-style pop (Zhongguofeng)",
   "Amapiano",
   "Classic rock",
   "Bluegrass",
@@ -891,10 +901,10 @@
   "Swing jazz",
   "Flamenco",
   "Bebop",
-  "Reggae"
+  "Reggae",
+  "Minimalist music"
  ],
  "recent_instruments": [
-  "Bagpipes",
   "Conga",
   "Xiao flute",
   "Celesta",
@@ -923,7 +933,8 @@
   "Ukulele",
   "Bianzhong bells",
   "Didgeridoo",
-  "Trombone"
+  "Trombone",
+  "Tabla"
  ],
- "artwork_toggle": 57
+ "artwork_toggle": 58
 }

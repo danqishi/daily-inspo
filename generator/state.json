@@ -57,7 +57,8 @@
    "https://www.youtube.com/watch?v=jJ75Eq8h9y8",
    "https://www.youtube.com/watch?v=AtyajxQmxFU",
    "https://www.youtube.com/watch?v=a-96CfHecNQ",
-   "https://www.youtube.com/watch?v=p3Hg_ugUmAE"
+   "https://www.youtube.com/watch?v=p3Hg_ugUmAE",
+   "https://www.youtube.com/watch?v=IDOdt30rAiQ"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -117,7 +118,8 @@
    "https://www.digitaling.com/projects/382402.html",
    "https://vimeo.com/1234009463",
    "https://vimeo.com/1256892216",
-   "https://www.digitaling.com/projects/381443.html"
+   "https://www.digitaling.com/projects/381443.html",
+   "https://www.digitaling.com/projects/370712.html"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -202,7 +204,9 @@
    "https://www.jxxy.net/ai/articles/rss-runway-how-to-use-seedance-2-6-4k-30s-video-timed-beats-prompts-reference-roles-edit-extend-flash-tier-2026-12-17",
    "https://bigolab.com/zh-hk/guides/29491-midjourney-concept-to-nano-banana-3-svg-layering-r23",
    "https://www.bbshuaxia.cn/shouji/202612/16406.html",
-   "https://bigolab.com/guides/34689-indie-product-launch-video-jimeng-kling4-r24"
+   "https://bigolab.com/guides/34689-indie-product-launch-video-jimeng-kling4-r24",
+   "https://ip.net.coffee/ai/news/20261224s.html",
+   "https://istarry.com.cn/ps/ai-image-prompt-structure-guide"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -243,7 +247,8 @@
    "全民进入大回忆时代",
    "一条小团团版葬爱家族",
    "夯爆了",
-   "No.9卡点舞挑战"
+   "No.9卡点舞挑战",
+   "九键盲打挑战"
   ],
   "hot_music": [
    "恋人",
@@ -324,7 +329,9 @@
    "背着风流泪",
    "我恨明月不照我",
    "东方",
-   "请你抱着我抱着我"
+   "请你抱着我抱着我",
+   "可惜不是你",
+   "陪你过冬天"
   ],
   "artwork": [
    437326,
@@ -384,7 +391,8 @@
    50897,
    271890,
    437344,
-   282163
+   282163,
+   37971
   ],
   "novel": [
    "4916",
@@ -492,7 +500,9 @@
    "1541",
    "cp:2205609",
    "7819",
-   "jj:2434072"
+   "jj:2434072",
+   "4294",
+   "cp:159116"
   ],
   "novel_rejected": [
    "46670",
@@ -556,7 +566,8 @@
    "cp:1096042",
    "jj:8798955",
    "1537",
-   "cp:1895126"
+   "cp:1895126",
+   "cp:1475542"
   ],
   "film_directors": [
    "杜琪峰",
@@ -612,7 +623,8 @@
    "彼得·斯特里克兰",
    "霍尔·哈特利",
    "维尔纳·赫尔佐格",
-   "李睿珺"
+   "李睿珺",
+   "阿诺查·苏薇查柯邦"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -668,7 +680,8 @@
    "Where Is Armo?",
    "Cavatina",
    "The Ludlows",
-   "Rain (I Want a Simple Life)"
+   "Rain (I Want a Simple Life)",
+   "Song for Jesse"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -775,7 +788,9 @@
    "tempotango",
    "初恋大件事",
    "无人受伤",
-   "手撕系统后我穿回来了"
+   "手撕系统后我穿回来了",
+   "梦里浮生之倾国",
+   "攻略对象出了错"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -830,7 +845,8 @@
    "静极——谁的叹嘘？\n密西西比河此刻风雨，在那边攀缘而走。\n地球这壁，一人无语独坐。",
    "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire.",
    "Wer spricht von Siegen? Überstehn ist alles.",
-   "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。"
+   "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。",
+   "O body swayed to music, O brightening glance,\nHow can we know the dancer from the dance?"
   ],
   "posters": [
    "迷魂记",
@@ -867,13 +883,13 @@
    "诺斯费拉图",
    "《左轮手枪》",
    "悲伤的贝拉多娜",
-   "闪灵"
+   "闪灵",
+   "《Out to Lunch!》（外出午餐）"
   ]
  },
  "finance_count": {},
- "design_index": 59,
+ "design_index": 60,
  "recent_music_styles": [
-  "Amapiano",
   "Classic rock",
   "Bluegrass",
   "Tango",
@@ -902,10 +918,10 @@
   "Flamenco",
   "Bebop",
   "Reggae",
-  "Minimalist music"
+  "Minimalist music",
+  "Bedroom pop"
  ],
  "recent_instruments": [
-  "Conga",
   "Xiao flute",
   "Celesta",
   "Mandolin",
@@ -934,7 +950,8 @@
   "Bianzhong bells",
   "Didgeridoo",
   "Trombone",
-  "Tabla"
+  "Tabla",
+  "Saxophone"
  ],
- "artwork_toggle": 58
+ "artwork_toggle": 59
 }

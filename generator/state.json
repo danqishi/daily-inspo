@@ -58,7 +58,8 @@
    "https://www.youtube.com/watch?v=AtyajxQmxFU",
    "https://www.youtube.com/watch?v=a-96CfHecNQ",
    "https://www.youtube.com/watch?v=p3Hg_ugUmAE",
-   "https://www.youtube.com/watch?v=IDOdt30rAiQ"
+   "https://www.youtube.com/watch?v=IDOdt30rAiQ",
+   "https://www.youtube.com/watch?v=AH5PgbGIjaU"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -119,7 +120,8 @@
    "https://vimeo.com/1234009463",
    "https://vimeo.com/1256892216",
    "https://www.digitaling.com/projects/381443.html",
-   "https://www.digitaling.com/projects/370712.html"
+   "https://www.digitaling.com/projects/370712.html",
+   "https://vimeo.com/390733557"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -206,7 +208,9 @@
    "https://www.bbshuaxia.cn/shouji/202612/16406.html",
    "https://bigolab.com/guides/34689-indie-product-launch-video-jimeng-kling4-r24",
    "https://ip.net.coffee/ai/news/20261224s.html",
-   "https://istarry.com.cn/ps/ai-image-prompt-structure-guide"
+   "https://istarry.com.cn/ps/ai-image-prompt-structure-guide",
+   "https://maomu.com/a/jimeng-seedance-26-flash",
+   "https://akiraxclaw.com/blog/google-flow-credits-how-many-videos"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -248,7 +252,8 @@
    "一条小团团版葬爱家族",
    "夯爆了",
    "No.9卡点舞挑战",
-   "九键盲打挑战"
+   "九键盲打挑战",
+   "和热梗小人一起喜羊羊"
   ],
   "hot_music": [
    "恋人",
@@ -331,7 +336,9 @@
    "东方",
    "请你抱着我抱着我",
    "可惜不是你",
-   "陪你过冬天"
+   "陪你过冬天",
+   "给未来的自己",
+   "你是我朝思暮想的姑娘"
   ],
   "artwork": [
    437326,
@@ -392,7 +399,8 @@
    271890,
    437344,
    282163,
-   37971
+   37971,
+   282756
   ],
   "novel": [
    "4916",
@@ -502,7 +510,9 @@
    "7819",
    "jj:2434072",
    "4294",
-   "cp:159116"
+   "cp:159116",
+   "48865",
+   "jj:5341157"
   ],
   "novel_rejected": [
    "46670",
@@ -567,7 +577,9 @@
    "jj:8798955",
    "1537",
    "cp:1895126",
-   "cp:1475542"
+   "cp:1475542",
+   "jj:3053218",
+   "jj:4477670"
   ],
   "film_directors": [
    "杜琪峰",
@@ -624,7 +636,8 @@
    "霍尔·哈特利",
    "维尔纳·赫尔佐格",
    "李睿珺",
-   "阿诺查·苏薇查柯邦"
+   "阿诺查·苏薇查柯邦",
+   "大林宣彦"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -681,7 +694,8 @@
    "Cavatina",
    "The Ludlows",
    "Rain (I Want a Simple Life)",
-   "Song for Jesse"
+   "Song for Jesse",
+   "Promontory"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -790,7 +804,9 @@
    "无人受伤",
    "手撕系统后我穿回来了",
    "梦里浮生之倾国",
-   "攻略对象出了错"
+   "攻略对象出了错",
+   "唯女子与小人",
+   "全族捧我当国王"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -846,7 +862,8 @@
    "There's no such thing as adventure. There's no such thing as romance. There's only trouble and desire.",
    "Wer spricht von Siegen? Überstehn ist alles.",
    "昔人已乘黄鹤去，此地空余黄鹤楼。\n黄鹤一去不复返，白云千载空悠悠。",
-   "O body swayed to music, O brightening glance,\nHow can we know the dancer from the dance?"
+   "O body swayed to music, O brightening glance,\nHow can we know the dancer from the dance?",
+   "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι νάναι μακρύς ο δρόμος,\nγεμάτος περιπέτειες, γεμάτος γνώσεις."
   ],
   "posters": [
    "迷魂记",
@@ -884,13 +901,13 @@
    "《左轮手枪》",
    "悲伤的贝拉多娜",
    "闪灵",
-   "《Out to Lunch!》（外出午餐）"
+   "《Out to Lunch!》（外出午餐）",
+   "发条橙"
   ]
  },
  "finance_count": {},
- "design_index": 60,
+ "design_index": 61,
  "recent_music_styles": [
-  "Classic rock",
   "Bluegrass",
   "Tango",
   "Emo",
@@ -919,10 +936,10 @@
   "Bebop",
   "Reggae",
   "Minimalist music",
-  "Bedroom pop"
+  "Bedroom pop",
+  "Lo-fi hip hop"
  ],
  "recent_instruments": [
-  "Xiao flute",
   "Celesta",
   "Mandolin",
   "Cajon",
@@ -951,7 +968,8 @@
   "Didgeridoo",
   "Trombone",
   "Tabla",
-  "Saxophone"
+  "Saxophone",
+  "Synthesizer"
  ],
- "artwork_toggle": 59
+ "artwork_toggle": 60
 }

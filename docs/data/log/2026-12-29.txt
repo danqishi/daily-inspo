@@ -1,0 +1,58 @@
+04:34:43 生成 2026-12-29（周二），AI：deepseek/deepseek-flash
+04:34:43 🤖 AI 创意视频
+04:34:43   搜索 #1：AI 动画短片 画风 惊艳
+04:34:44   搜索 #2：AI music video creative generated
+04:34:53   完成，1 条
+04:34:56 ✨ 创意视频
+04:34:56   Vimeo Staff Picks：6 条未推过
+04:34:58   搜索 #3：一镜到底 伪纪录片 实验短片
+04:34:58   搜索 #4：one take mockumentary experimental short film
+04:35:20   完成，1 条
+04:35:23 🛠 AI 视频和图片制作资讯
+04:35:23   搜索 #5：AI 视频 省积分 技巧 免费额度
+04:35:23   搜索 #6：可灵 即梦 海螺 Vidu AI视频 新功能 更新
+04:35:24   搜索 #7：AI image generator new model update Midjourney Flux Gemini
+04:35:32   完成，2 条
+04:35:35 🔥 抖音热梗
+04:35:37   热榜 douyin：49 条
+04:35:37   搜索 #8：抖音 热梗 盘点 本周
+04:35:37   搜索 #9：抖音 新梗 爆火
+04:35:40   搜索 #10：和热梗小人一起喜羊羊 是什么梗 出处
+04:35:40   搜索 #11：抖音 和热梗小人一起喜羊羊
+04:35:44   完成，1 条
+04:35:47 🎵 抖音热门音乐
+04:35:47   网易云网络热歌榜：10 首
+04:35:48   网易云飙升榜：99 首
+04:35:48   搜索 #12：抖音 热门 BGM 台词 音频 最近
+04:36:03   完成，2 条
+04:36:06 🎨 设计风格
+04:36:15   搜索 #13：Steampunk art design examples
+04:36:18   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+04:36:25   图片下载失败 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20000_Nautilus_engines.：429 Client Error: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20000_Nautilus_engines.jpg/960px-20000_Nautilus_engines.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+04:36:26   配图：检查 3 张，不合格 0 张，留下 3 张
+04:36:48   完成，2 条
+04:36:51 🎼 音乐风格和乐器
+04:37:10   维基共享资源搜索失败：Expecting value: line 1 column 1 (char 0)
+04:37:14   配图：检查 1 张，不合格 1 张，留下 0 张
+04:37:14   完成，2 条
+04:37:17 🖼 摄影和画作
+04:37:21   搜索 #14：Wrack William Henry Fox Talbot 1839 Met museum
+04:37:32   完成，1 条
+04:37:35 🎬 导演、电影和配乐
+04:38:27   第 1 次失败：ValueError: 模型没有返回合法 JSON
+04:39:04   完成，3 条
+04:39:07 ✒️ 每日一句
+04:39:15   搜索 #15："Rien ne distingue les souvenirs des autres moments : ce n'est que plus tard qu'ils se rappellent, à cause de leurs cicatrices." 克里斯·马克
+04:39:17   搜索 #16：Rien ne distingue les souvenirs des autres moments : ce n'est que plus tard qu'ils se rappellent, à cause de leurs cicatrices. 《堤》
+04:39:19   出处没核实到：Rien ne distingue les souvenirs des autr / 克里斯·马克
+04:39:36   搜索 #17："Σα βγεις στον πηγαιμό για την Ιθάκη,
+να εύχεσαι νάναι μακρύς ο δρόμος,
+γεμάτος περιπέτειες, γεμάτος γνώσεις." 卡瓦菲斯
+04:39:38   完成，1 条
+04:39:41 📚 双男主小说
+04:39:47   扫文：标签「he」找到 10 本候选
+04:39:59   《全世界都以为我以身镇魔》扫文评分只有 5.23，跳过
+04:40:05   《我在阴阳两界反复横跳的那些年》扫文评分只有 6.31，跳过
+04:40:13   完成，2 条
+04:40:16 完成：ok，用了 17 次搜索 → /home/runner/work/daily-inspo/daily-inspo/docs/data/2026-12-29.json
+

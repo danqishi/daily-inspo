@@ -61,7 +61,8 @@
    "https://www.youtube.com/watch?v=IDOdt30rAiQ",
    "https://www.youtube.com/watch?v=AH5PgbGIjaU",
    "https://www.youtube.com/watch?v=trn_mOwhnmY",
-   "https://www.youtube.com/watch?v=H6pfknh5QO4"
+   "https://www.youtube.com/watch?v=H6pfknh5QO4",
+   "https://www.youtube.com/watch?v=HAKApqkfoBQ"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -125,7 +126,8 @@
    "https://www.digitaling.com/projects/370712.html",
    "https://vimeo.com/390733557",
    "https://vimeo.com/1257643144",
-   "https://vimeo.com/118870180"
+   "https://vimeo.com/118870180",
+   "https://vimeo.com/165803164"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -218,7 +220,9 @@
    "https://finance.ifeng.com/c/8z9WLvcwHGC",
    "https://note.com/onemorevision/n/n8399ea1d849c",
    "https://www.subclip.app/zh/blogs/consistent-character-ai-camera-moves",
-   "https://wedoingai.com/article/ai-text-to-image-software-2026"
+   "https://wedoingai.com/article/ai-text-to-image-software-2026",
+   "https://aibotgo.net/blog/hailuo-video-guide-2026",
+   "https://leadde.ai/zh/blog/how-to-make-3-d-animation-with-ai-step-by-step-guide"
   ],
   "meme": [
    "筷子加水泥塞你嘴里",
@@ -263,7 +267,8 @@
    "九键盲打挑战",
    "和热梗小人一起喜羊羊",
    "做我的猫转场挑战",
-   "生成你的专属食物网名"
+   "生成你的专属食物网名",
+   "你是否在雪山救过狐狸/酱板鸭"
   ],
   "hot_music": [
    "恋人",
@@ -351,7 +356,9 @@
    "你是我朝思暮想的姑娘",
    "冬叶",
    "葡萄成熟时",
-   "两 难"
+   "两 难",
+   "落空",
+   "你听得到"
   ],
   "artwork": [
    437326,
@@ -415,7 +422,8 @@
    37971,
    282756,
    437881,
-   282602
+   282602,
+   459131
   ],
   "novel": [
    "4916",
@@ -531,7 +539,9 @@
    "7732",
    "cp:568499",
    "376",
-   "jj:4601592"
+   "jj:4601592",
+   "1837",
+   "cp:2112632"
   ],
   "novel_rejected": [
    "46670",
@@ -601,7 +611,8 @@
    "jj:4477670",
    "61965",
    "cp:376582",
-   "56"
+   "56",
+   "85362"
   ],
   "film_directors": [
    "杜琪峰",
@@ -661,7 +672,8 @@
    "阿诺查·苏薇查柯邦",
    "大林宣彦",
    "清水宏",
-   "莱奥·卡拉克斯"
+   "莱奥·卡拉克斯",
+   "张俊焕"
   ],
   "film_tracks": [
    "Yumeji's Theme",
@@ -721,7 +733,8 @@
    "Song for Jesse",
    "Promontory",
    "The Bygone Days",
-   "Le Grand Choral"
+   "Le Grand Choral",
+   "Time"
   ],
   "novel_titles": [
    "尖白深渊4暗棋",
@@ -836,7 +849,9 @@
    "调教师男友的日常s男友的日常",
    "有瑕",
    "王子病的春天与时光擦肩而过",
-   "媳妇儿他越养越歪重生"
+   "媳妇儿他越养越歪重生",
+   "警察故事之燕飞",
+   "坏你好事"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -895,7 +910,8 @@
    "O body swayed to music, O brightening glance,\nHow can we know the dancer from the dance?",
    "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι νάναι μακρύς ο δρόμος,\nγεμάτος περιπέτειες, γεμάτος γνώσεις.",
    "你坐在船上，应该是游山的态度，看看四周物色，随处可见的山，岸旁的乌桕，河边的红蓼和白苹，渔舍，各式各样的桥，困倦的时候睡在舱中拿出随笔来看，或者冲一碗清茶喝喝。",
-   "那一天我二十一岁，在我一生的黄金时代。我有好多奢望。我想爱，想吃，还想在一瞬间变成天上半明半暗的云。"
+   "那一天我二十一岁，在我一生的黄金时代。我有好多奢望。我想爱，想吃，还想在一瞬间变成天上半明半暗的云。",
+   "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason."
   ],
   "posters": [
    "迷魂记",
@@ -936,13 +952,13 @@
    "《Out to Lunch!》（外出午餐）",
    "发条橙",
    "《死小孩字母表》",
-   "2001太空漫游"
+   "2001太空漫游",
+   "愿你在此"
   ]
  },
  "finance_count": {},
- "design_index": 63,
+ "design_index": 64,
  "recent_music_styles": [
-  "Emo",
   "House",
   "Mandopop",
   "Indie rock",
@@ -971,10 +987,10 @@
   "Bedroom pop",
   "Lo-fi hip hop",
   "Drum and bass",
-  "Acid jazz"
+  "Acid jazz",
+  "UK garage"
  ],
  "recent_instruments": [
-  "Cajon",
   "Xylophone",
   "Flute",
   "Piano",
@@ -1003,7 +1019,8 @@
   "Saxophone",
   "Synthesizer",
   "Shamisen",
-  "Yangqin"
+  "Yangqin",
+  "Handpan"
  ],
- "artwork_toggle": 62
+ "artwork_toggle": 63
 }

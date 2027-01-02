@@ -62,7 +62,8 @@
    "https://www.youtube.com/watch?v=AH5PgbGIjaU",
    "https://www.youtube.com/watch?v=trn_mOwhnmY",
    "https://www.youtube.com/watch?v=H6pfknh5QO4",
-   "https://www.youtube.com/watch?v=HAKApqkfoBQ"
+   "https://www.youtube.com/watch?v=HAKApqkfoBQ",
+   "https://www.youtube.com/watch?v=_0gmNke2OYE"
   ],
   "creative_video": [
    "https://www.bilibili.com/video/BV1Qfps6EEVr",
@@ -127,7 +128,8 @@
    "https://vimeo.com/390733557",
    "https://vimeo.com/1257643144",
    "https://vimeo.com/118870180",
-   "https://vimeo.com/165803164"
+   "https://vimeo.com/165803164",
+   "https://vimeo.com/105607706"
   ],
   "ai_news": [
    "https://www.youtube.com/@%E5%A4%A7%E5%9C%A3Ai%E8%87%AA%E4%B9%A0%E5%AE%A4/videos",
@@ -423,7 +425,8 @@
    282756,
    437881,
    282602,
-   459131
+   459131,
+   282022
   ],
   "novel": [
    "4916",
@@ -541,7 +544,9 @@
    "376",
    "jj:4601592",
    "1837",
-   "cp:2112632"
+   "cp:2112632",
+   "41495",
+   "jj:5455694"
   ],
   "novel_rejected": [
    "46670",
@@ -851,7 +856,9 @@
    "王子病的春天与时光擦肩而过",
    "媳妇儿他越养越歪重生",
    "警察故事之燕飞",
-   "坏你好事"
+   "坏你好事",
+   "刀锋与诗行",
+   "穿书后我救赎了圣父男主"
   ],
   "quotes": [
    "You can't get away from yourself by moving from one place to another.",
@@ -911,7 +918,8 @@
    "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι νάναι μακρύς ο δρόμος,\nγεμάτος περιπέτειες, γεμάτος γνώσεις.",
    "你坐在船上，应该是游山的态度，看看四周物色，随处可见的山，岸旁的乌桕，河边的红蓼和白苹，渔舍，各式各样的桥，困倦的时候睡在舱中拿出随笔来看，或者冲一碗清茶喝喝。",
    "那一天我二十一岁，在我一生的黄金时代。我有好多奢望。我想爱，想吃，还想在一瞬间变成天上半明半暗的云。",
-   "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason."
+   "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.",
+   "湖上影子，惟长堤一痕、湖心亭一点、与余舟一芥、舟中人两三粒而已。"
   ],
   "posters": [
    "迷魂记",
@@ -953,13 +961,13 @@
    "发条橙",
    "《死小孩字母表》",
    "2001太空漫游",
-   "愿你在此"
+   "愿你在此",
+   "阿基米德王子历险记"
   ]
  },
  "finance_count": {},
- "design_index": 64,
+ "design_index": 65,
  "recent_music_styles": [
-  "House",
   "Mandopop",
   "Indie rock",
   "Chinese traditional music",
@@ -988,10 +996,10 @@
   "Lo-fi hip hop",
   "Drum and bass",
   "Acid jazz",
-  "UK garage"
+  "UK garage",
+  "Gufeng"
  ],
  "recent_instruments": [
-  "Xylophone",
   "Flute",
   "Piano",
   "Marimba",
@@ -1020,7 +1028,8 @@
   "Synthesizer",
   "Shamisen",
   "Yangqin",
-  "Handpan"
+  "Handpan",
+  "Bongo drums"
  ],
- "artwork_toggle": 63
+ "artwork_toggle": 64
 }
